@@ -784,7 +784,8 @@
         ],
         "heShe": [
           "miâvarad",
-          "miyâre"
+          "miyâre",
+          "miâre"
         ],
         "we": [
           "miâvarim",
@@ -9297,6 +9298,2294 @@
     "notes": [
       "Answers are verb phrases without a subject pronoun. First answer is the formal teaching form; further entries include selected spoken or grammatical alternatives.",
       "Bâzi kardan = to play; bâ + person/animal = with. Dâshtam bâzi mikardam = I was playing."
+    ]
+  },
+  {
+    "id": "mix",
+    "meaning": "mix or combine",
+    "infinitive": "makhlut kardan",
+    "imperative": "makhlut kon",
+    "presentStem": "makhlut kon",
+    "pastStem": "makhlut kard",
+    "forms": {
+      "present": {
+        "i": [
+          "makhlut mikonam"
+        ],
+        "you": [
+          "makhlut mikoni"
+        ],
+        "heShe": [
+          "makhlut mikonad",
+          "makhlut mikone"
+        ],
+        "we": [
+          "makhlut mikonim"
+        ],
+        "youPlural": [
+          "makhlut mikonid",
+          "makhlut mikonin"
+        ],
+        "they": [
+          "makhlut mikonand",
+          "makhlut mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram makhlut mikonam"
+        ],
+        "you": [
+          "dâri makhlut mikoni"
+        ],
+        "heShe": [
+          "dârad makhlut mikonad",
+          "dâre makhlut mikone"
+        ],
+        "we": [
+          "dârim makhlut mikonim"
+        ],
+        "youPlural": [
+          "dârid makhlut mikonid",
+          "dârin makhlut mikonin"
+        ],
+        "they": [
+          "dârand makhlut mikonand",
+          "dâran makhlut mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "makhlut kardam"
+        ],
+        "you": [
+          "makhlut kardi"
+        ],
+        "heShe": [
+          "makhlut kard"
+        ],
+        "we": [
+          "makhlut kardim"
+        ],
+        "youPlural": [
+          "makhlut kardid",
+          "makhlut kardin"
+        ],
+        "they": [
+          "makhlut kardand",
+          "makhlut kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam makhlut mikardam"
+        ],
+        "you": [
+          "dâshti makhlut mikardi"
+        ],
+        "heShe": [
+          "dâsht makhlut mikard"
+        ],
+        "we": [
+          "dâshtim makhlut mikardim"
+        ],
+        "youPlural": [
+          "dâshtid makhlut mikardid",
+          "dâshtin makhlut mikardin"
+        ],
+        "they": [
+          "dâshtand makhlut mikardand",
+          "dâshtan makhlut mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "makhlut khâham kard"
+        ],
+        "you": [
+          "makhlut khâhi kard"
+        ],
+        "heShe": [
+          "makhlut khâhad kard"
+        ],
+        "we": [
+          "makhlut khâhim kard"
+        ],
+        "youPlural": [
+          "makhlut khâhid kard"
+        ],
+        "they": [
+          "makhlut khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad makhlut konam",
+          "bâyad makhlut bekonam"
+        ],
+        "you": [
+          "bâyad makhlut koni",
+          "bâyad makhlut bekoni"
+        ],
+        "heShe": [
+          "bâyad makhlut konad",
+          "bâyad makhlut kone",
+          "bâyad makhlut bekonad",
+          "bâyad makhlut bekone"
+        ],
+        "we": [
+          "bâyad makhlut konim",
+          "bâyad makhlut bekonim"
+        ],
+        "youPlural": [
+          "bâyad makhlut konid",
+          "bâyad makhlut konin",
+          "bâyad makhlut bekonid",
+          "bâyad makhlut bekonin"
+        ],
+        "they": [
+          "bâyad makhlut konand",
+          "bâyad makhlut konan",
+          "bâyad makhlut bekonand",
+          "bâyad makhlut bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "makhlut kardan = mix or combine. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "add",
+    "meaning": "add",
+    "infinitive": "ezâfe kardan",
+    "imperative": "ezâfe kon",
+    "presentStem": "ezâfe kon",
+    "pastStem": "ezâfe kard",
+    "forms": {
+      "present": {
+        "i": [
+          "ezâfe mikonam"
+        ],
+        "you": [
+          "ezâfe mikoni"
+        ],
+        "heShe": [
+          "ezâfe mikonad",
+          "ezâfe mikone"
+        ],
+        "we": [
+          "ezâfe mikonim"
+        ],
+        "youPlural": [
+          "ezâfe mikonid",
+          "ezâfe mikonin"
+        ],
+        "they": [
+          "ezâfe mikonand",
+          "ezâfe mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram ezâfe mikonam"
+        ],
+        "you": [
+          "dâri ezâfe mikoni"
+        ],
+        "heShe": [
+          "dârad ezâfe mikonad",
+          "dâre ezâfe mikone"
+        ],
+        "we": [
+          "dârim ezâfe mikonim"
+        ],
+        "youPlural": [
+          "dârid ezâfe mikonid",
+          "dârin ezâfe mikonin"
+        ],
+        "they": [
+          "dârand ezâfe mikonand",
+          "dâran ezâfe mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "ezâfe kardam"
+        ],
+        "you": [
+          "ezâfe kardi"
+        ],
+        "heShe": [
+          "ezâfe kard"
+        ],
+        "we": [
+          "ezâfe kardim"
+        ],
+        "youPlural": [
+          "ezâfe kardid",
+          "ezâfe kardin"
+        ],
+        "they": [
+          "ezâfe kardand",
+          "ezâfe kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam ezâfe mikardam"
+        ],
+        "you": [
+          "dâshti ezâfe mikardi"
+        ],
+        "heShe": [
+          "dâsht ezâfe mikard"
+        ],
+        "we": [
+          "dâshtim ezâfe mikardim"
+        ],
+        "youPlural": [
+          "dâshtid ezâfe mikardid",
+          "dâshtin ezâfe mikardin"
+        ],
+        "they": [
+          "dâshtand ezâfe mikardand",
+          "dâshtan ezâfe mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "ezâfe khâham kard"
+        ],
+        "you": [
+          "ezâfe khâhi kard"
+        ],
+        "heShe": [
+          "ezâfe khâhad kard"
+        ],
+        "we": [
+          "ezâfe khâhim kard"
+        ],
+        "youPlural": [
+          "ezâfe khâhid kard"
+        ],
+        "they": [
+          "ezâfe khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad ezâfe konam",
+          "bâyad ezâfe bekonam"
+        ],
+        "you": [
+          "bâyad ezâfe koni",
+          "bâyad ezâfe bekoni"
+        ],
+        "heShe": [
+          "bâyad ezâfe konad",
+          "bâyad ezâfe kone",
+          "bâyad ezâfe bekonad",
+          "bâyad ezâfe bekone"
+        ],
+        "we": [
+          "bâyad ezâfe konim",
+          "bâyad ezâfe bekonim"
+        ],
+        "youPlural": [
+          "bâyad ezâfe konid",
+          "bâyad ezâfe konin",
+          "bâyad ezâfe bekonid",
+          "bâyad ezâfe bekonin"
+        ],
+        "they": [
+          "bâyad ezâfe konand",
+          "bâyad ezâfe konan",
+          "bâyad ezâfe bekonand",
+          "bâyad ezâfe bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "ezâfe kardan = add. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "chop",
+    "meaning": "chop into pieces",
+    "infinitive": "khord kardan",
+    "imperative": "khord kon",
+    "presentStem": "khord kon",
+    "pastStem": "khord kard",
+    "forms": {
+      "present": {
+        "i": [
+          "khord mikonam"
+        ],
+        "you": [
+          "khord mikoni"
+        ],
+        "heShe": [
+          "khord mikonad",
+          "khord mikone"
+        ],
+        "we": [
+          "khord mikonim"
+        ],
+        "youPlural": [
+          "khord mikonid",
+          "khord mikonin"
+        ],
+        "they": [
+          "khord mikonand",
+          "khord mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram khord mikonam"
+        ],
+        "you": [
+          "dâri khord mikoni"
+        ],
+        "heShe": [
+          "dârad khord mikonad",
+          "dâre khord mikone"
+        ],
+        "we": [
+          "dârim khord mikonim"
+        ],
+        "youPlural": [
+          "dârid khord mikonid",
+          "dârin khord mikonin"
+        ],
+        "they": [
+          "dârand khord mikonand",
+          "dâran khord mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "khord kardam"
+        ],
+        "you": [
+          "khord kardi"
+        ],
+        "heShe": [
+          "khord kard"
+        ],
+        "we": [
+          "khord kardim"
+        ],
+        "youPlural": [
+          "khord kardid",
+          "khord kardin"
+        ],
+        "they": [
+          "khord kardand",
+          "khord kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam khord mikardam"
+        ],
+        "you": [
+          "dâshti khord mikardi"
+        ],
+        "heShe": [
+          "dâsht khord mikard"
+        ],
+        "we": [
+          "dâshtim khord mikardim"
+        ],
+        "youPlural": [
+          "dâshtid khord mikardid",
+          "dâshtin khord mikardin"
+        ],
+        "they": [
+          "dâshtand khord mikardand",
+          "dâshtan khord mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khord khâham kard"
+        ],
+        "you": [
+          "khord khâhi kard"
+        ],
+        "heShe": [
+          "khord khâhad kard"
+        ],
+        "we": [
+          "khord khâhim kard"
+        ],
+        "youPlural": [
+          "khord khâhid kard"
+        ],
+        "they": [
+          "khord khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad khord konam",
+          "bâyad khord bekonam"
+        ],
+        "you": [
+          "bâyad khord koni",
+          "bâyad khord bekoni"
+        ],
+        "heShe": [
+          "bâyad khord konad",
+          "bâyad khord kone",
+          "bâyad khord bekonad",
+          "bâyad khord bekone"
+        ],
+        "we": [
+          "bâyad khord konim",
+          "bâyad khord bekonim"
+        ],
+        "youPlural": [
+          "bâyad khord konid",
+          "bâyad khord konin",
+          "bâyad khord bekonid",
+          "bâyad khord bekonin"
+        ],
+        "they": [
+          "bâyad khord konand",
+          "bâyad khord konan",
+          "bâyad khord bekonand",
+          "bâyad khord bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "khord kardan = chop into pieces. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "work",
+    "meaning": "work",
+    "infinitive": "kâr kardan",
+    "imperative": "kâr kon",
+    "presentStem": "kâr kon",
+    "pastStem": "kâr kard",
+    "forms": {
+      "present": {
+        "i": [
+          "kâr mikonam"
+        ],
+        "you": [
+          "kâr mikoni"
+        ],
+        "heShe": [
+          "kâr mikonad",
+          "kâr mikone"
+        ],
+        "we": [
+          "kâr mikonim"
+        ],
+        "youPlural": [
+          "kâr mikonid",
+          "kâr mikonin"
+        ],
+        "they": [
+          "kâr mikonand",
+          "kâr mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram kâr mikonam"
+        ],
+        "you": [
+          "dâri kâr mikoni"
+        ],
+        "heShe": [
+          "dârad kâr mikonad",
+          "dâre kâr mikone"
+        ],
+        "we": [
+          "dârim kâr mikonim"
+        ],
+        "youPlural": [
+          "dârid kâr mikonid",
+          "dârin kâr mikonin"
+        ],
+        "they": [
+          "dârand kâr mikonand",
+          "dâran kâr mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "kâr kardam"
+        ],
+        "you": [
+          "kâr kardi"
+        ],
+        "heShe": [
+          "kâr kard"
+        ],
+        "we": [
+          "kâr kardim"
+        ],
+        "youPlural": [
+          "kâr kardid",
+          "kâr kardin"
+        ],
+        "they": [
+          "kâr kardand",
+          "kâr kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam kâr mikardam"
+        ],
+        "you": [
+          "dâshti kâr mikardi"
+        ],
+        "heShe": [
+          "dâsht kâr mikard"
+        ],
+        "we": [
+          "dâshtim kâr mikardim"
+        ],
+        "youPlural": [
+          "dâshtid kâr mikardid",
+          "dâshtin kâr mikardin"
+        ],
+        "they": [
+          "dâshtand kâr mikardand",
+          "dâshtan kâr mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "kâr khâham kard"
+        ],
+        "you": [
+          "kâr khâhi kard"
+        ],
+        "heShe": [
+          "kâr khâhad kard"
+        ],
+        "we": [
+          "kâr khâhim kard"
+        ],
+        "youPlural": [
+          "kâr khâhid kard"
+        ],
+        "they": [
+          "kâr khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad kâr konam",
+          "bâyad kâr bekonam"
+        ],
+        "you": [
+          "bâyad kâr koni",
+          "bâyad kâr bekoni"
+        ],
+        "heShe": [
+          "bâyad kâr konad",
+          "bâyad kâr kone",
+          "bâyad kâr bekonad",
+          "bâyad kâr bekone"
+        ],
+        "we": [
+          "bâyad kâr konim",
+          "bâyad kâr bekonim"
+        ],
+        "youPlural": [
+          "bâyad kâr konid",
+          "bâyad kâr konin",
+          "bâyad kâr bekonid",
+          "bâyad kâr bekonin"
+        ],
+        "they": [
+          "bâyad kâr konand",
+          "bâyad kâr konan",
+          "bâyad kâr bekonand",
+          "bâyad kâr bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "kâr kardan = work. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "play-music",
+    "meaning": "play recorded music",
+    "infinitive": "pakhsh kardan",
+    "imperative": "pakhsh kon",
+    "presentStem": "pakhsh kon",
+    "pastStem": "pakhsh kard",
+    "forms": {
+      "present": {
+        "i": [
+          "pakhsh mikonam"
+        ],
+        "you": [
+          "pakhsh mikoni"
+        ],
+        "heShe": [
+          "pakhsh mikonad",
+          "pakhsh mikone"
+        ],
+        "we": [
+          "pakhsh mikonim"
+        ],
+        "youPlural": [
+          "pakhsh mikonid",
+          "pakhsh mikonin"
+        ],
+        "they": [
+          "pakhsh mikonand",
+          "pakhsh mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram pakhsh mikonam"
+        ],
+        "you": [
+          "dâri pakhsh mikoni"
+        ],
+        "heShe": [
+          "dârad pakhsh mikonad",
+          "dâre pakhsh mikone"
+        ],
+        "we": [
+          "dârim pakhsh mikonim"
+        ],
+        "youPlural": [
+          "dârid pakhsh mikonid",
+          "dârin pakhsh mikonin"
+        ],
+        "they": [
+          "dârand pakhsh mikonand",
+          "dâran pakhsh mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "pakhsh kardam"
+        ],
+        "you": [
+          "pakhsh kardi"
+        ],
+        "heShe": [
+          "pakhsh kard"
+        ],
+        "we": [
+          "pakhsh kardim"
+        ],
+        "youPlural": [
+          "pakhsh kardid",
+          "pakhsh kardin"
+        ],
+        "they": [
+          "pakhsh kardand",
+          "pakhsh kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam pakhsh mikardam"
+        ],
+        "you": [
+          "dâshti pakhsh mikardi"
+        ],
+        "heShe": [
+          "dâsht pakhsh mikard"
+        ],
+        "we": [
+          "dâshtim pakhsh mikardim"
+        ],
+        "youPlural": [
+          "dâshtid pakhsh mikardid",
+          "dâshtin pakhsh mikardin"
+        ],
+        "they": [
+          "dâshtand pakhsh mikardand",
+          "dâshtan pakhsh mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "pakhsh khâham kard"
+        ],
+        "you": [
+          "pakhsh khâhi kard"
+        ],
+        "heShe": [
+          "pakhsh khâhad kard"
+        ],
+        "we": [
+          "pakhsh khâhim kard"
+        ],
+        "youPlural": [
+          "pakhsh khâhid kard"
+        ],
+        "they": [
+          "pakhsh khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad pakhsh konam",
+          "bâyad pakhsh bekonam"
+        ],
+        "you": [
+          "bâyad pakhsh koni",
+          "bâyad pakhsh bekoni"
+        ],
+        "heShe": [
+          "bâyad pakhsh konad",
+          "bâyad pakhsh kone",
+          "bâyad pakhsh bekonad",
+          "bâyad pakhsh bekone"
+        ],
+        "we": [
+          "bâyad pakhsh konim",
+          "bâyad pakhsh bekonim"
+        ],
+        "youPlural": [
+          "bâyad pakhsh konid",
+          "bâyad pakhsh konin",
+          "bâyad pakhsh bekonid",
+          "bâyad pakhsh bekonin"
+        ],
+        "they": [
+          "bâyad pakhsh konand",
+          "bâyad pakhsh konan",
+          "bâyad pakhsh bekonand",
+          "bâyad pakhsh bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "pakhsh kardan = play recorded music. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "pay-bill",
+    "meaning": "pay or settle a bill",
+    "infinitive": "pardâkht kardan",
+    "imperative": "pardâkht kon",
+    "presentStem": "pardâkht kon",
+    "pastStem": "pardâkht kard",
+    "forms": {
+      "present": {
+        "i": [
+          "pardâkht mikonam"
+        ],
+        "you": [
+          "pardâkht mikoni"
+        ],
+        "heShe": [
+          "pardâkht mikonad",
+          "pardâkht mikone"
+        ],
+        "we": [
+          "pardâkht mikonim"
+        ],
+        "youPlural": [
+          "pardâkht mikonid",
+          "pardâkht mikonin"
+        ],
+        "they": [
+          "pardâkht mikonand",
+          "pardâkht mikonan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram pardâkht mikonam"
+        ],
+        "you": [
+          "dâri pardâkht mikoni"
+        ],
+        "heShe": [
+          "dârad pardâkht mikonad",
+          "dâre pardâkht mikone"
+        ],
+        "we": [
+          "dârim pardâkht mikonim"
+        ],
+        "youPlural": [
+          "dârid pardâkht mikonid",
+          "dârin pardâkht mikonin"
+        ],
+        "they": [
+          "dârand pardâkht mikonand",
+          "dâran pardâkht mikonan"
+        ]
+      },
+      "past": {
+        "i": [
+          "pardâkht kardam"
+        ],
+        "you": [
+          "pardâkht kardi"
+        ],
+        "heShe": [
+          "pardâkht kard"
+        ],
+        "we": [
+          "pardâkht kardim"
+        ],
+        "youPlural": [
+          "pardâkht kardid",
+          "pardâkht kardin"
+        ],
+        "they": [
+          "pardâkht kardand",
+          "pardâkht kardan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam pardâkht mikardam"
+        ],
+        "you": [
+          "dâshti pardâkht mikardi"
+        ],
+        "heShe": [
+          "dâsht pardâkht mikard"
+        ],
+        "we": [
+          "dâshtim pardâkht mikardim"
+        ],
+        "youPlural": [
+          "dâshtid pardâkht mikardid",
+          "dâshtin pardâkht mikardin"
+        ],
+        "they": [
+          "dâshtand pardâkht mikardand",
+          "dâshtan pardâkht mikardan"
+        ]
+      },
+      "future": {
+        "i": [
+          "pardâkht khâham kard"
+        ],
+        "you": [
+          "pardâkht khâhi kard"
+        ],
+        "heShe": [
+          "pardâkht khâhad kard"
+        ],
+        "we": [
+          "pardâkht khâhim kard"
+        ],
+        "youPlural": [
+          "pardâkht khâhid kard"
+        ],
+        "they": [
+          "pardâkht khâhand kard"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad pardâkht konam",
+          "bâyad pardâkht bekonam"
+        ],
+        "you": [
+          "bâyad pardâkht koni",
+          "bâyad pardâkht bekoni"
+        ],
+        "heShe": [
+          "bâyad pardâkht konad",
+          "bâyad pardâkht kone",
+          "bâyad pardâkht bekonad",
+          "bâyad pardâkht bekone"
+        ],
+        "we": [
+          "bâyad pardâkht konim",
+          "bâyad pardâkht bekonim"
+        ],
+        "youPlural": [
+          "bâyad pardâkht konid",
+          "bâyad pardâkht konin",
+          "bâyad pardâkht bekonid",
+          "bâyad pardâkht bekonin"
+        ],
+        "they": [
+          "bâyad pardâkht konand",
+          "bâyad pardâkht konan",
+          "bâyad pardâkht bekonand",
+          "bâyad pardâkht bekonan"
+        ]
+      }
+    },
+    "notes": [
+      "pardâkht kardan = pay or settle a bill. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "order",
+    "meaning": "place an order",
+    "infinitive": "sefâresh dâdan",
+    "imperative": "sefâresh bedeh",
+    "presentStem": "sefâresh deh",
+    "pastStem": "sefâresh dâd",
+    "forms": {
+      "present": {
+        "i": [
+          "sefâresh mideham",
+          "sefâresh midam"
+        ],
+        "you": [
+          "sefâresh midehi",
+          "sefâresh midi"
+        ],
+        "heShe": [
+          "sefâresh midehad",
+          "sefâresh mide"
+        ],
+        "we": [
+          "sefâresh midehim",
+          "sefâresh midim"
+        ],
+        "youPlural": [
+          "sefâresh midehid",
+          "sefâresh midin"
+        ],
+        "they": [
+          "sefâresh midehand",
+          "sefâresh midan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram sefâresh mideham",
+          "dâram sefâresh midam"
+        ],
+        "you": [
+          "dâri sefâresh midehi",
+          "dâri sefâresh midi"
+        ],
+        "heShe": [
+          "dârad sefâresh midehad",
+          "dâre sefâresh mide"
+        ],
+        "we": [
+          "dârim sefâresh midehim",
+          "dârim sefâresh midim"
+        ],
+        "youPlural": [
+          "dârid sefâresh midehid",
+          "dârin sefâresh midin"
+        ],
+        "they": [
+          "dârand sefâresh midehand",
+          "dâran sefâresh midan"
+        ]
+      },
+      "past": {
+        "i": [
+          "sefâresh dâdam"
+        ],
+        "you": [
+          "sefâresh dâdi"
+        ],
+        "heShe": [
+          "sefâresh dâd"
+        ],
+        "we": [
+          "sefâresh dâdim"
+        ],
+        "youPlural": [
+          "sefâresh dâdid",
+          "sefâresh dâdin"
+        ],
+        "they": [
+          "sefâresh dâdand",
+          "sefâresh dâdan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam sefâresh midâdam"
+        ],
+        "you": [
+          "dâshti sefâresh midâdi"
+        ],
+        "heShe": [
+          "dâsht sefâresh midâd"
+        ],
+        "we": [
+          "dâshtim sefâresh midâdim"
+        ],
+        "youPlural": [
+          "dâshtid sefâresh midâdid",
+          "dâshtin sefâresh midâdin"
+        ],
+        "they": [
+          "dâshtand sefâresh midâdand",
+          "dâshtan sefâresh midâdan"
+        ]
+      },
+      "future": {
+        "i": [
+          "sefâresh khâham dâd"
+        ],
+        "you": [
+          "sefâresh khâhi dâd"
+        ],
+        "heShe": [
+          "sefâresh khâhad dâd"
+        ],
+        "we": [
+          "sefâresh khâhim dâd"
+        ],
+        "youPlural": [
+          "sefâresh khâhid dâd"
+        ],
+        "they": [
+          "sefâresh khâhand dâd"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad sefâresh bedeham",
+          "bâyad sefâresh bedam"
+        ],
+        "you": [
+          "bâyad sefâresh bedehi",
+          "bâyad sefâresh bedi"
+        ],
+        "heShe": [
+          "bâyad sefâresh bedehad",
+          "bâyad sefâresh bede"
+        ],
+        "we": [
+          "bâyad sefâresh bedehim",
+          "bâyad sefâresh bedim"
+        ],
+        "youPlural": [
+          "bâyad sefâresh bedehid",
+          "bâyad sefâresh bedin"
+        ],
+        "they": [
+          "bâyad sefâresh bedehand",
+          "bâyad sefâresh bedan"
+        ]
+      }
+    },
+    "notes": [
+      "sefâresh dâdan = place an order. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "prefer",
+    "meaning": "prefer",
+    "infinitive": "tarjih dâdan",
+    "imperative": "tarjih bedeh",
+    "presentStem": "tarjih deh",
+    "pastStem": "tarjih dâd",
+    "forms": {
+      "present": {
+        "i": [
+          "tarjih mideham",
+          "tarjih midam"
+        ],
+        "you": [
+          "tarjih midehi",
+          "tarjih midi"
+        ],
+        "heShe": [
+          "tarjih midehad",
+          "tarjih mide"
+        ],
+        "we": [
+          "tarjih midehim",
+          "tarjih midim"
+        ],
+        "youPlural": [
+          "tarjih midehid",
+          "tarjih midin"
+        ],
+        "they": [
+          "tarjih midehand",
+          "tarjih midan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram tarjih mideham",
+          "dâram tarjih midam"
+        ],
+        "you": [
+          "dâri tarjih midehi",
+          "dâri tarjih midi"
+        ],
+        "heShe": [
+          "dârad tarjih midehad",
+          "dâre tarjih mide"
+        ],
+        "we": [
+          "dârim tarjih midehim",
+          "dârim tarjih midim"
+        ],
+        "youPlural": [
+          "dârid tarjih midehid",
+          "dârin tarjih midin"
+        ],
+        "they": [
+          "dârand tarjih midehand",
+          "dâran tarjih midan"
+        ]
+      },
+      "past": {
+        "i": [
+          "tarjih dâdam"
+        ],
+        "you": [
+          "tarjih dâdi"
+        ],
+        "heShe": [
+          "tarjih dâd"
+        ],
+        "we": [
+          "tarjih dâdim"
+        ],
+        "youPlural": [
+          "tarjih dâdid",
+          "tarjih dâdin"
+        ],
+        "they": [
+          "tarjih dâdand",
+          "tarjih dâdan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam tarjih midâdam"
+        ],
+        "you": [
+          "dâshti tarjih midâdi"
+        ],
+        "heShe": [
+          "dâsht tarjih midâd"
+        ],
+        "we": [
+          "dâshtim tarjih midâdim"
+        ],
+        "youPlural": [
+          "dâshtid tarjih midâdid",
+          "dâshtin tarjih midâdin"
+        ],
+        "they": [
+          "dâshtand tarjih midâdand",
+          "dâshtan tarjih midâdan"
+        ]
+      },
+      "future": {
+        "i": [
+          "tarjih khâham dâd"
+        ],
+        "you": [
+          "tarjih khâhi dâd"
+        ],
+        "heShe": [
+          "tarjih khâhad dâd"
+        ],
+        "we": [
+          "tarjih khâhim dâd"
+        ],
+        "youPlural": [
+          "tarjih khâhid dâd"
+        ],
+        "they": [
+          "tarjih khâhand dâd"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad tarjih bedeham",
+          "bâyad tarjih bedam"
+        ],
+        "you": [
+          "bâyad tarjih bedehi",
+          "bâyad tarjih bedi"
+        ],
+        "heShe": [
+          "bâyad tarjih bedehad",
+          "bâyad tarjih bede"
+        ],
+        "we": [
+          "bâyad tarjih bedehim",
+          "bâyad tarjih bedim"
+        ],
+        "youPlural": [
+          "bâyad tarjih bedehid",
+          "bâyad tarjih bedin"
+        ],
+        "they": [
+          "bâyad tarjih bedehand",
+          "bâyad tarjih bedan"
+        ]
+      }
+    },
+    "notes": [
+      "tarjih dâdan = prefer. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "notify",
+    "meaning": "let someone know",
+    "infinitive": "khabar dâdan",
+    "imperative": "khabar bedeh",
+    "presentStem": "khabar deh",
+    "pastStem": "khabar dâd",
+    "forms": {
+      "present": {
+        "i": [
+          "khabar mideham",
+          "khabar midam"
+        ],
+        "you": [
+          "khabar midehi",
+          "khabar midi"
+        ],
+        "heShe": [
+          "khabar midehad",
+          "khabar mide"
+        ],
+        "we": [
+          "khabar midehim",
+          "khabar midim"
+        ],
+        "youPlural": [
+          "khabar midehid",
+          "khabar midin"
+        ],
+        "they": [
+          "khabar midehand",
+          "khabar midan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram khabar mideham",
+          "dâram khabar midam"
+        ],
+        "you": [
+          "dâri khabar midehi",
+          "dâri khabar midi"
+        ],
+        "heShe": [
+          "dârad khabar midehad",
+          "dâre khabar mide"
+        ],
+        "we": [
+          "dârim khabar midehim",
+          "dârim khabar midim"
+        ],
+        "youPlural": [
+          "dârid khabar midehid",
+          "dârin khabar midin"
+        ],
+        "they": [
+          "dârand khabar midehand",
+          "dâran khabar midan"
+        ]
+      },
+      "past": {
+        "i": [
+          "khabar dâdam"
+        ],
+        "you": [
+          "khabar dâdi"
+        ],
+        "heShe": [
+          "khabar dâd"
+        ],
+        "we": [
+          "khabar dâdim"
+        ],
+        "youPlural": [
+          "khabar dâdid",
+          "khabar dâdin"
+        ],
+        "they": [
+          "khabar dâdand",
+          "khabar dâdan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam khabar midâdam"
+        ],
+        "you": [
+          "dâshti khabar midâdi"
+        ],
+        "heShe": [
+          "dâsht khabar midâd"
+        ],
+        "we": [
+          "dâshtim khabar midâdim"
+        ],
+        "youPlural": [
+          "dâshtid khabar midâdid",
+          "dâshtin khabar midâdin"
+        ],
+        "they": [
+          "dâshtand khabar midâdand",
+          "dâshtan khabar midâdan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khabar khâham dâd"
+        ],
+        "you": [
+          "khabar khâhi dâd"
+        ],
+        "heShe": [
+          "khabar khâhad dâd"
+        ],
+        "we": [
+          "khabar khâhim dâd"
+        ],
+        "youPlural": [
+          "khabar khâhid dâd"
+        ],
+        "they": [
+          "khabar khâhand dâd"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad khabar bedeham",
+          "bâyad khabar bedam"
+        ],
+        "you": [
+          "bâyad khabar bedehi",
+          "bâyad khabar bedi"
+        ],
+        "heShe": [
+          "bâyad khabar bedehad",
+          "bâyad khabar bede"
+        ],
+        "we": [
+          "bâyad khabar bedehim",
+          "bâyad khabar bedim"
+        ],
+        "youPlural": [
+          "bâyad khabar bedehid",
+          "bâyad khabar bedin"
+        ],
+        "they": [
+          "bâyad khabar bedehand",
+          "bâyad khabar bedan"
+        ]
+      }
+    },
+    "notes": [
+      "khabar dâdan = let someone know. Keep the non-verbal part before the future auxiliary."
+    ]
+  },
+  {
+    "id": "stir",
+    "meaning": "stir or whisk",
+    "infinitive": "ham zadan",
+    "imperative": "ham bezan",
+    "presentStem": "ham zan",
+    "pastStem": "ham zad",
+    "forms": {
+      "present": {
+        "i": [
+          "ham mizanam"
+        ],
+        "you": [
+          "ham mizani"
+        ],
+        "heShe": [
+          "ham mizanad",
+          "ham mizane"
+        ],
+        "we": [
+          "ham mizanim"
+        ],
+        "youPlural": [
+          "ham mizanid",
+          "ham mizanin"
+        ],
+        "they": [
+          "ham mizanand",
+          "ham mizanan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram ham mizanam"
+        ],
+        "you": [
+          "dâri ham mizani"
+        ],
+        "heShe": [
+          "dârad ham mizanad",
+          "dâre ham mizane"
+        ],
+        "we": [
+          "dârim ham mizanim"
+        ],
+        "youPlural": [
+          "dârid ham mizanid",
+          "dârin ham mizanin"
+        ],
+        "they": [
+          "dârand ham mizanand",
+          "dâran ham mizanan"
+        ]
+      },
+      "past": {
+        "i": [
+          "ham zadam"
+        ],
+        "you": [
+          "ham zadi"
+        ],
+        "heShe": [
+          "ham zad"
+        ],
+        "we": [
+          "ham zadim"
+        ],
+        "youPlural": [
+          "ham zadid",
+          "ham zadin"
+        ],
+        "they": [
+          "ham zadand",
+          "ham zadan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam ham mizadam"
+        ],
+        "you": [
+          "dâshti ham mizadi"
+        ],
+        "heShe": [
+          "dâsht ham mizad"
+        ],
+        "we": [
+          "dâshtim ham mizadim"
+        ],
+        "youPlural": [
+          "dâshtid ham mizadid",
+          "dâshtin ham mizadin"
+        ],
+        "they": [
+          "dâshtand ham mizadand",
+          "dâshtan ham mizadan"
+        ]
+      },
+      "future": {
+        "i": [
+          "ham khâham zad"
+        ],
+        "you": [
+          "ham khâhi zad"
+        ],
+        "heShe": [
+          "ham khâhad zad"
+        ],
+        "we": [
+          "ham khâhim zad"
+        ],
+        "youPlural": [
+          "ham khâhid zad"
+        ],
+        "they": [
+          "ham khâhand zad"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad ham bezanam"
+        ],
+        "you": [
+          "bâyad ham bezani"
+        ],
+        "heShe": [
+          "bâyad ham bezanad",
+          "bâyad ham bezane"
+        ],
+        "we": [
+          "bâyad ham bezanim"
+        ],
+        "youPlural": [
+          "bâyad ham bezanid",
+          "bâyad ham bezanin"
+        ],
+        "they": [
+          "bâyad ham bezanand",
+          "bâyad ham bezanan"
+        ]
+      }
+    },
+    "notes": [
+      "ham zadan = stir or whisk. The first answer is the standard form."
+    ]
+  },
+  {
+    "id": "call",
+    "meaning": "call by phone",
+    "infinitive": "zang zadan",
+    "imperative": "zang bezan",
+    "presentStem": "zang zan",
+    "pastStem": "zang zad",
+    "forms": {
+      "present": {
+        "i": [
+          "zang mizanam"
+        ],
+        "you": [
+          "zang mizani"
+        ],
+        "heShe": [
+          "zang mizanad",
+          "zang mizane"
+        ],
+        "we": [
+          "zang mizanim"
+        ],
+        "youPlural": [
+          "zang mizanid",
+          "zang mizanin"
+        ],
+        "they": [
+          "zang mizanand",
+          "zang mizanan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram zang mizanam"
+        ],
+        "you": [
+          "dâri zang mizani"
+        ],
+        "heShe": [
+          "dârad zang mizanad",
+          "dâre zang mizane"
+        ],
+        "we": [
+          "dârim zang mizanim"
+        ],
+        "youPlural": [
+          "dârid zang mizanid",
+          "dârin zang mizanin"
+        ],
+        "they": [
+          "dârand zang mizanand",
+          "dâran zang mizanan"
+        ]
+      },
+      "past": {
+        "i": [
+          "zang zadam"
+        ],
+        "you": [
+          "zang zadi"
+        ],
+        "heShe": [
+          "zang zad"
+        ],
+        "we": [
+          "zang zadim"
+        ],
+        "youPlural": [
+          "zang zadid",
+          "zang zadin"
+        ],
+        "they": [
+          "zang zadand",
+          "zang zadan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam zang mizadam"
+        ],
+        "you": [
+          "dâshti zang mizadi"
+        ],
+        "heShe": [
+          "dâsht zang mizad"
+        ],
+        "we": [
+          "dâshtim zang mizadim"
+        ],
+        "youPlural": [
+          "dâshtid zang mizadid",
+          "dâshtin zang mizadin"
+        ],
+        "they": [
+          "dâshtand zang mizadand",
+          "dâshtan zang mizadan"
+        ]
+      },
+      "future": {
+        "i": [
+          "zang khâham zad"
+        ],
+        "you": [
+          "zang khâhi zad"
+        ],
+        "heShe": [
+          "zang khâhad zad"
+        ],
+        "we": [
+          "zang khâhim zad"
+        ],
+        "youPlural": [
+          "zang khâhid zad"
+        ],
+        "they": [
+          "zang khâhand zad"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad zang bezanam"
+        ],
+        "you": [
+          "bâyad zang bezani"
+        ],
+        "heShe": [
+          "bâyad zang bezanad",
+          "bâyad zang bezane"
+        ],
+        "we": [
+          "bâyad zang bezanim"
+        ],
+        "youPlural": [
+          "bâyad zang bezanid",
+          "bâyad zang bezanin"
+        ],
+        "they": [
+          "bâyad zang bezanand",
+          "bâyad zang bezanan"
+        ]
+      }
+    },
+    "notes": [
+      "zang zadan = call by phone. The first answer is the standard form."
+    ]
+  },
+  {
+    "id": "drink",
+    "meaning": "drink",
+    "infinitive": "nushidan",
+    "imperative": "benush",
+    "presentStem": "nush",
+    "pastStem": "nushid",
+    "forms": {
+      "present": {
+        "i": [
+          "minusham"
+        ],
+        "you": [
+          "minushi"
+        ],
+        "heShe": [
+          "minushad",
+          "minushe"
+        ],
+        "we": [
+          "minushim"
+        ],
+        "youPlural": [
+          "minushid",
+          "minushin"
+        ],
+        "they": [
+          "minushand",
+          "minushan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram minusham"
+        ],
+        "you": [
+          "dâri minushi"
+        ],
+        "heShe": [
+          "dârad minushad",
+          "dâre minushe"
+        ],
+        "we": [
+          "dârim minushim"
+        ],
+        "youPlural": [
+          "dârid minushid",
+          "dârin minushin"
+        ],
+        "they": [
+          "dârand minushand",
+          "dâran minushan"
+        ]
+      },
+      "past": {
+        "i": [
+          "nushidam"
+        ],
+        "you": [
+          "nushidi"
+        ],
+        "heShe": [
+          "nushid"
+        ],
+        "we": [
+          "nushidim"
+        ],
+        "youPlural": [
+          "nushidid",
+          "nushidin"
+        ],
+        "they": [
+          "nushidand",
+          "nushidan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam minushidam"
+        ],
+        "you": [
+          "dâshti minushidi"
+        ],
+        "heShe": [
+          "dâsht minushid"
+        ],
+        "we": [
+          "dâshtim minushidim"
+        ],
+        "youPlural": [
+          "dâshtid minushidid",
+          "dâshtin minushidin"
+        ],
+        "they": [
+          "dâshtand minushidand",
+          "dâshtan minushidan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khâham nushid"
+        ],
+        "you": [
+          "khâhi nushid"
+        ],
+        "heShe": [
+          "khâhad nushid"
+        ],
+        "we": [
+          "khâhim nushid"
+        ],
+        "youPlural": [
+          "khâhid nushid"
+        ],
+        "they": [
+          "khâhand nushid"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad benusham"
+        ],
+        "you": [
+          "bâyad benushi"
+        ],
+        "heShe": [
+          "bâyad benushad",
+          "bâyad benushe"
+        ],
+        "we": [
+          "bâyad benushim"
+        ],
+        "youPlural": [
+          "bâyad benushid",
+          "bâyad benushin"
+        ],
+        "they": [
+          "bâyad benushand",
+          "bâyad benushan"
+        ]
+      }
+    },
+    "notes": [
+      "nushidan = drink. The first answer is the standard form."
+    ]
+  },
+  {
+    "id": "cut",
+    "meaning": "cut or slice",
+    "infinitive": "boridan",
+    "imperative": "bebor",
+    "presentStem": "bor",
+    "pastStem": "borid",
+    "forms": {
+      "present": {
+        "i": [
+          "miboram"
+        ],
+        "you": [
+          "mibori"
+        ],
+        "heShe": [
+          "miborad",
+          "mibore"
+        ],
+        "we": [
+          "miborim"
+        ],
+        "youPlural": [
+          "miborid",
+          "miborin"
+        ],
+        "they": [
+          "miborand",
+          "miboran"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram miboram"
+        ],
+        "you": [
+          "dâri mibori"
+        ],
+        "heShe": [
+          "dârad miborad",
+          "dâre mibore"
+        ],
+        "we": [
+          "dârim miborim"
+        ],
+        "youPlural": [
+          "dârid miborid",
+          "dârin miborin"
+        ],
+        "they": [
+          "dârand miborand",
+          "dâran miboran"
+        ]
+      },
+      "past": {
+        "i": [
+          "boridam"
+        ],
+        "you": [
+          "boridi"
+        ],
+        "heShe": [
+          "borid"
+        ],
+        "we": [
+          "boridim"
+        ],
+        "youPlural": [
+          "boridid",
+          "boridin"
+        ],
+        "they": [
+          "boridand",
+          "boridan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam miboridam"
+        ],
+        "you": [
+          "dâshti miboridi"
+        ],
+        "heShe": [
+          "dâsht miborid"
+        ],
+        "we": [
+          "dâshtim miboridim"
+        ],
+        "youPlural": [
+          "dâshtid miboridid",
+          "dâshtin miboridin"
+        ],
+        "they": [
+          "dâshtand miboridand",
+          "dâshtan miboridan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khâham borid"
+        ],
+        "you": [
+          "khâhi borid"
+        ],
+        "heShe": [
+          "khâhad borid"
+        ],
+        "we": [
+          "khâhim borid"
+        ],
+        "youPlural": [
+          "khâhid borid"
+        ],
+        "they": [
+          "khâhand borid"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad beboram"
+        ],
+        "you": [
+          "bâyad bebori"
+        ],
+        "heShe": [
+          "bâyad beborad",
+          "bâyad bebore"
+        ],
+        "we": [
+          "bâyad beborim"
+        ],
+        "youPlural": [
+          "bâyad beborid",
+          "bâyad beborin"
+        ],
+        "they": [
+          "bâyad beborand",
+          "bâyad beboran"
+        ]
+      }
+    },
+    "notes": [
+      "boridan = cut or slice. The first answer is the standard form."
+    ]
+  },
+  {
+    "id": "taste",
+    "meaning": "taste or sample",
+    "infinitive": "cheshidan",
+    "imperative": "bechesh",
+    "presentStem": "chesh",
+    "pastStem": "cheshid",
+    "forms": {
+      "present": {
+        "i": [
+          "michesham"
+        ],
+        "you": [
+          "micheshi"
+        ],
+        "heShe": [
+          "micheshad",
+          "micheshe"
+        ],
+        "we": [
+          "micheshim"
+        ],
+        "youPlural": [
+          "micheshid",
+          "micheshin"
+        ],
+        "they": [
+          "micheshand",
+          "micheshan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram michesham"
+        ],
+        "you": [
+          "dâri micheshi"
+        ],
+        "heShe": [
+          "dârad micheshad",
+          "dâre micheshe"
+        ],
+        "we": [
+          "dârim micheshim"
+        ],
+        "youPlural": [
+          "dârid micheshid",
+          "dârin micheshin"
+        ],
+        "they": [
+          "dârand micheshand",
+          "dâran micheshan"
+        ]
+      },
+      "past": {
+        "i": [
+          "cheshidam"
+        ],
+        "you": [
+          "cheshidi"
+        ],
+        "heShe": [
+          "cheshid"
+        ],
+        "we": [
+          "cheshidim"
+        ],
+        "youPlural": [
+          "cheshidid",
+          "cheshidin"
+        ],
+        "they": [
+          "cheshidand",
+          "cheshidan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam micheshidam"
+        ],
+        "you": [
+          "dâshti micheshidi"
+        ],
+        "heShe": [
+          "dâsht micheshid"
+        ],
+        "we": [
+          "dâshtim micheshidim"
+        ],
+        "youPlural": [
+          "dâshtid micheshidid",
+          "dâshtin micheshidin"
+        ],
+        "they": [
+          "dâshtand micheshidand",
+          "dâshtan micheshidan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khâham cheshid"
+        ],
+        "you": [
+          "khâhi cheshid"
+        ],
+        "heShe": [
+          "khâhad cheshid"
+        ],
+        "we": [
+          "khâhim cheshid"
+        ],
+        "youPlural": [
+          "khâhid cheshid"
+        ],
+        "they": [
+          "khâhand cheshid"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad bechesham"
+        ],
+        "you": [
+          "bâyad becheshi"
+        ],
+        "heShe": [
+          "bâyad becheshad",
+          "bâyad becheshe"
+        ],
+        "we": [
+          "bâyad becheshim"
+        ],
+        "youPlural": [
+          "bâyad becheshid",
+          "bâyad becheshin"
+        ],
+        "they": [
+          "bâyad becheshand",
+          "bâyad becheshan"
+        ]
+      }
+    },
+    "notes": [
+      "cheshidan = taste or sample. The first answer is the standard form."
+    ]
+  },
+  {
+    "id": "boil",
+    "meaning": "bring to the boil",
+    "infinitive": "jushândan",
+    "imperative": "bejushân",
+    "presentStem": "jushân",
+    "pastStem": "jushând",
+    "forms": {
+      "present": {
+        "i": [
+          "mijushânam",
+          "mijushunam"
+        ],
+        "you": [
+          "mijushâni",
+          "mijushuni"
+        ],
+        "heShe": [
+          "mijushânad",
+          "mijushune"
+        ],
+        "we": [
+          "mijushânim",
+          "mijushunim"
+        ],
+        "youPlural": [
+          "mijushânid",
+          "mijushunin"
+        ],
+        "they": [
+          "mijushânand",
+          "mijushunan"
+        ]
+      },
+      "presentContinuous": {
+        "i": [
+          "dâram mijushânam",
+          "dâram mijushunam"
+        ],
+        "you": [
+          "dâri mijushâni",
+          "dâri mijushuni"
+        ],
+        "heShe": [
+          "dârad mijushânad",
+          "dâre mijushune"
+        ],
+        "we": [
+          "dârim mijushânim",
+          "dârim mijushunim"
+        ],
+        "youPlural": [
+          "dârid mijushânid",
+          "dârin mijushunin"
+        ],
+        "they": [
+          "dârand mijushânand",
+          "dâran mijushunan"
+        ]
+      },
+      "past": {
+        "i": [
+          "jushândam",
+          "jushundam"
+        ],
+        "you": [
+          "jushândi",
+          "jushundi"
+        ],
+        "heShe": [
+          "jushând",
+          "jushund"
+        ],
+        "we": [
+          "jushândim",
+          "jushundim"
+        ],
+        "youPlural": [
+          "jushândid",
+          "jushundin"
+        ],
+        "they": [
+          "jushândand",
+          "jushundan"
+        ]
+      },
+      "pastContinuous": {
+        "i": [
+          "dâshtam mijushândam",
+          "dâshtam mijushundam"
+        ],
+        "you": [
+          "dâshti mijushândi",
+          "dâshti mijushundi"
+        ],
+        "heShe": [
+          "dâsht mijushând",
+          "dâsht mijushund"
+        ],
+        "we": [
+          "dâshtim mijushândim",
+          "dâshtim mijushundim"
+        ],
+        "youPlural": [
+          "dâshtid mijushândid",
+          "dâshtin mijushundin"
+        ],
+        "they": [
+          "dâshtand mijushândand",
+          "dâshtan mijushundan"
+        ]
+      },
+      "future": {
+        "i": [
+          "khâham jushând"
+        ],
+        "you": [
+          "khâhi jushând"
+        ],
+        "heShe": [
+          "khâhad jushând"
+        ],
+        "we": [
+          "khâhim jushând"
+        ],
+        "youPlural": [
+          "khâhid jushând"
+        ],
+        "they": [
+          "khâhand jushând"
+        ]
+      },
+      "must": {
+        "i": [
+          "bâyad bejushânam",
+          "bâyad bejushunam"
+        ],
+        "you": [
+          "bâyad bejushâni",
+          "bâyad bejushuni"
+        ],
+        "heShe": [
+          "bâyad bejushânad",
+          "bâyad bejushune"
+        ],
+        "we": [
+          "bâyad bejushânim",
+          "bâyad bejushunim"
+        ],
+        "youPlural": [
+          "bâyad bejushânid",
+          "bâyad bejushunin"
+        ],
+        "they": [
+          "bâyad bejushânand",
+          "bâyad bejushunan"
+        ]
+      }
+    },
+    "notes": [
+      "jushândan = bring to the boil. The first answer is the standard form."
     ]
   }
 ]

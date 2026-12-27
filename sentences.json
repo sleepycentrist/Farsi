@@ -7768,5 +7768,2751 @@
     "grammar": "clothing-in-context",
     "register": "spoken",
     "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s01",
+    "topic": "clothing",
+    "prompt": "I wore jeans today.",
+    "tiles": [
+      "pushidam",
+      "jin",
+      "shalvâr-e",
+      "emruz",
+      "man"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "emruz",
+        "shalvâr-e",
+        "jin",
+        "pushidam"
+      ]
+    ],
+    "explanation": "Pushidam means I wore or put on. Persian: من امروز شلوار جین پوشیدم.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s02",
+    "topic": "clothing",
+    "prompt": "This shirt is very pretty.",
+    "tiles": [
+      "ghashange",
+      "kheili",
+      "pirâhan",
+      "in"
+    ],
+    "acceptedAnswers": [
+      [
+        "in",
+        "pirâhan",
+        "kheili",
+        "ghashange"
+      ]
+    ],
+    "explanation": "Pirâhan can mean shirt or dress depending on context. Persian: این پیراهن خیلی قشنگه.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s03",
+    "topic": "clothing",
+    "prompt": "Where are my shoes?",
+    "tiles": [
+      "kojân?",
+      "kafsh-hâm"
+    ],
+    "acceptedAnswers": [
+      [
+        "kafsh-hâm",
+        "kojân?"
+      ]
+    ],
+    "explanation": "The ending -hâm combines the plural with my. Persian: کفش‌هام کجان؟",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s04",
+    "topic": "clothing",
+    "prompt": "I want to buy a new jacket.",
+    "tiles": [
+      "bekharam",
+      "jadid",
+      "kot-e",
+      "ye",
+      "mikhâm"
+    ],
+    "acceptedAnswers": [
+      [
+        "mikhâm",
+        "ye",
+        "kot-e",
+        "jadid",
+        "bekharam"
+      ]
+    ],
+    "explanation": "Bekharam follows mikhâm to express what I want to buy. Persian: می‌خوام یه کت جدید بخرم.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s05",
+    "topic": "clothing",
+    "prompt": "Can I try this on?",
+    "tiles": [
+      "bepusham?",
+      "ino",
+      "mitunam"
+    ],
+    "acceptedAnswers": [
+      [
+        "mitunam",
+        "ino",
+        "bepusham?"
+      ]
+    ],
+    "explanation": "Ino means this one as the object. Bepusham means put on here. A shop-specific alternative is mitunam ino porov konam? (می‌تونم اینو پرو کنم؟). Persian: می‌تونم اینو بپوشم؟",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s06",
+    "topic": "clothing",
+    "prompt": "It fits me.",
+    "tiles": [
+      "andâzam-e"
+    ],
+    "acceptedAnswers": [
+      [
+        "andâzam-e"
+      ]
+    ],
+    "explanation": "Andâze budan means to fit or be the right size. Andâze-st (اندازه‌ست) means it is the right size. The ending -am refers to me. Persian: اندازه‌مه.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s07",
+    "topic": "clothing",
+    "prompt": "He takes off his jacket.",
+    "tiles": [
+      "miâre",
+      "dar",
+      "kotesh-o"
+    ],
+    "acceptedAnswers": [
+      [
+        "kotesh-o",
+        "dar",
+        "miâre"
+      ]
+    ],
+    "explanation": "Dar miâre means takes off. Miâre on its own means brings. Persian: کتش رو درمیاره.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "clothes-1124-s08",
+    "topic": "clothing",
+    "prompt": "He brings his jacket.",
+    "tiles": [
+      "miâre",
+      "kotesh-o"
+    ],
+    "acceptedAnswers": [
+      [
+        "kotesh-o",
+        "miâre"
+      ]
+    ],
+    "explanation": "Miâre is the spoken third-person singular of âvordan. It is also written miyâre in Finglish. Persian: کتش رو میاره.",
+    "source": "List Farsi Clothes Words — 24 November 2026",
+    "grammar": "clothing-in-context",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s001",
+    "topic": "food",
+    "prompt": "I cook a fried egg in a frying pan with eggs, oil, salt and pepper.",
+    "tiles": [
+      "bâ",
+      "morgh",
+      "namak",
+      "felfel",
+      "mâhitâbe",
+      "mipazam",
+      "man",
+      "tokhm-e",
+      "rowghan",
+      "va",
+      "dar",
+      "nimru"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "bâ",
+        "tokhm-e",
+        "morgh",
+        "rowghan",
+        "namak",
+        "va",
+        "felfel",
+        "dar",
+        "mâhitâbe",
+        "nimru",
+        "mipazam"
+      ]
+    ],
+    "explanation": "Put the ingredients after bâ and keep nimru next to mipazam. Persian: من با تخم‌مرغ، روغن، نمک و فلفل در ماهیتابه نیمرو می‌پزم.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s002",
+    "topic": "food",
+    "prompt": "Yesterday I put eggs, tomatoes, oil, salt and pepper in the frying pan.",
+    "tiles": [
+      "man",
+      "morgh",
+      "rowghan",
+      "va",
+      "dar",
+      "rikhtam",
+      "diruz",
+      "tokhm-e",
+      "goje-farangi",
+      "namak",
+      "felfel",
+      "mâhitâbe"
+    ],
+    "acceptedAnswers": [
+      [
+        "diruz",
+        "man",
+        "tokhm-e",
+        "morgh",
+        "goje-farangi",
+        "rowghan",
+        "namak",
+        "va",
+        "felfel",
+        "dar",
+        "mâhitâbe",
+        "rikhtam"
+      ]
+    ],
+    "explanation": "Rikhtam means I put the ingredients in. Pokhtam describes cooking them. Persian: دیروز من تخم‌مرغ، گوجه‌فرنگی، روغن، نمک و فلفل در ماهیتابه ریختم.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s003",
+    "topic": "food",
+    "prompt": "Then I stirred them together and cooked an omelette.",
+    "tiles": [
+      "ânhâ",
+      "bâ",
+      "ham",
+      "va",
+      "pokhtam",
+      "ba’d",
+      "râ",
+      "ham",
+      "zadam",
+      "omlet"
+    ],
+    "acceptedAnswers": [
+      [
+        "ba’d",
+        "ânhâ",
+        "râ",
+        "bâ",
+        "ham",
+        "ham",
+        "zadam",
+        "va",
+        "omlet",
+        "pokhtam"
+      ]
+    ],
+    "explanation": "Ânhâ râ refers to the ingredients. Bâ ham means together and ham zadam means I stirred. Persian: بعد آن‌ها را با هم هم زدم و املت پختم.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s004",
+    "topic": "food",
+    "prompt": "My mother cooks three days a week and my father two days a week.",
+    "tiles": [
+      "dar",
+      "se",
+      "va",
+      "do",
+      "ghazâ",
+      "mâdaram",
+      "hafte",
+      "ruz",
+      "pedaram",
+      "ruz",
+      "mipazad"
+    ],
+    "acceptedAnswers": [
+      [
+        "mâdaram",
+        "dar",
+        "hafte",
+        "se",
+        "ruz",
+        "va",
+        "pedaram",
+        "do",
+        "ruz",
+        "ghazâ",
+        "mipazad"
+      ]
+    ],
+    "explanation": "Dar hafte sets the weekly frequency. The two clauses share ghazâ mipazad. Persian: مادرم در هفته سه روز و پدرم دو روز غذا می‌پزد.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s005",
+    "topic": "food",
+    "prompt": "Last week I didn’t cook, but this week I’m cooking every day.",
+    "tiles": [
+      "pish",
+      "ghazâ",
+      "ammâ",
+      "hafte",
+      "ruz",
+      "mipazam",
+      "hafte-ye",
+      "man",
+      "napokhtam",
+      "in",
+      "har",
+      "ghazâ"
+    ],
+    "acceptedAnswers": [
+      [
+        "hafte-ye",
+        "pish",
+        "man",
+        "ghazâ",
+        "napokhtam",
+        "ammâ",
+        "in",
+        "hafte",
+        "har",
+        "ruz",
+        "ghazâ",
+        "mipazam"
+      ]
+    ],
+    "explanation": "Use na- with the past stem pokht. Har ruz signals a repeated action, so use mipazam without dâram. Persian: هفتهٔ پیش من غذا نپختم اما این هفته هر روز غذا می‌پزم.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s006",
+    "topic": "food",
+    "prompt": "I will cook ghormeh sabzi twice this week.",
+    "tiles": [
+      "in",
+      "do",
+      "ghorme",
+      "khâham",
+      "man",
+      "hafte",
+      "bâr",
+      "sabzi",
+      "pokht"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "in",
+        "hafte",
+        "do",
+        "bâr",
+        "ghorme",
+        "sabzi",
+        "khâham",
+        "pokht"
+      ]
+    ],
+    "explanation": "Do bâr means twice. Khâham takes the bare past stem pokht. Persian: من این هفته دو بار قورمه‌سبزی خواهم پخت.",
+    "source": "HW_Correction_20261219 • handwritten corrections",
+    "grammar": "cooking",
+    "register": "formal",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s007",
+    "topic": "sentence-building",
+    "prompt": "I give the book to Ali.",
+    "tiles": [
+      "ketâb",
+      "be",
+      "midam",
+      "man",
+      "ro",
+      "Ali"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "ketâb",
+        "ro",
+        "be",
+        "Ali",
+        "midam"
+      ]
+    ],
+    "explanation": "Ro follows the specific object. Be marks the recipient. Persian: من کتاب رو به علی می‌دم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s008",
+    "topic": "sentence-building",
+    "prompt": "I give Ali a book.",
+    "tiles": [
+      "be",
+      "ketâb",
+      "man",
+      "Ali",
+      "midam"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "be",
+        "Ali",
+        "ketâb",
+        "midam"
+      ]
+    ],
+    "explanation": "An unspecified book needs no ro here. Persian: من به علی کتاب می‌دم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s009",
+    "topic": "sentence-building",
+    "prompt": "I wore my red dress.",
+    "tiles": [
+      "pirâhan-e",
+      "ro",
+      "man",
+      "ghermezam",
+      "pushidam"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "pirâhan-e",
+        "ghermezam",
+        "ro",
+        "pushidam"
+      ]
+    ],
+    "explanation": "Place ro after the entire phrase, including the adjective and possessive ending. Persian: من پیراهن قرمزم رو پوشیدم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s010",
+    "topic": "sentence-building",
+    "prompt": "I drink coffee every day.",
+    "tiles": [
+      "har",
+      "ghahve",
+      "man",
+      "ruz",
+      "mikhoram"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "har",
+        "ruz",
+        "ghahve",
+        "mikhoram"
+      ]
+    ],
+    "explanation": "Generic coffee has no ro. Khordan also works for drinking. Persian: من هر روز قهوه می‌خورم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s011",
+    "topic": "sentence-building",
+    "prompt": "I call you.",
+    "tiles": [
+      "be",
+      "zang",
+      "man",
+      "to",
+      "mizanam"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "be",
+        "to",
+        "zang",
+        "mizanam"
+      ]
+    ],
+    "explanation": "Zang zadan takes be before the person called. Persian: من به تو زنگ می‌زنم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s012",
+    "topic": "conversation",
+    "prompt": "Do you know Farsi?",
+    "tiles": [
+      "baladi",
+      "Fârsi"
+    ],
+    "acceptedAnswers": [
+      [
+        "Fârsi",
+        "baladi"
+      ]
+    ],
+    "explanation": "Balad plus -i asks about a skill. Baladam, baladi, balade, baladim, baladin, baladan are spoken forms. Formal plural forms include baladid and baladand. Persian: فارسی بلدی؟",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s013",
+    "topic": "conversation",
+    "prompt": "Do you know how to cook?",
+    "tiles": [
+      "baladi",
+      "âshpazi"
+    ],
+    "acceptedAnswers": [
+      [
+        "âshpazi",
+        "baladi"
+      ]
+    ],
+    "explanation": "Balad budan expresses knowing how. Persian: آشپزی بلدی؟",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s014",
+    "topic": "conversation",
+    "prompt": "I don’t know how to drive.",
+    "tiles": [
+      "balad",
+      "rânandegi",
+      "nistam"
+    ],
+    "acceptedAnswers": [
+      [
+        "rânandegi",
+        "balad",
+        "nistam"
+      ]
+    ],
+    "explanation": "Negate the copula. Balad budam means I knew how and balad nabudam means I didn’t. Persian: رانندگی بلد نیستم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s015",
+    "topic": "conversation",
+    "prompt": "I speak a little Farsi.",
+    "tiles": [
+      "yekam",
+      "sohbat",
+      "man",
+      "Fârsi",
+      "mikonam"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "yekam",
+        "Fârsi",
+        "sohbat",
+        "mikonam"
+      ]
+    ],
+    "explanation": "Sohbat kardan describes speaking. Balad budan describes the skill. Persian: من یکم فارسی صحبت می‌کنم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s016",
+    "topic": "conversation",
+    "prompt": "I didn’t know you were sick.",
+    "tiles": [
+      "mariz",
+      "nemidunestam",
+      "budi"
+    ],
+    "acceptedAnswers": [
+      [
+        "nemidunestam",
+        "mariz",
+        "budi"
+      ]
+    ],
+    "explanation": "For facts use dânestan. Formal nemidânestam becomes nemidunestam. Persian: نمی‌دونستم مریض بودی.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s017",
+    "topic": "conversation",
+    "prompt": "Were you ill?",
+    "tiles": [
+      "budi",
+      "mariz"
+    ],
+    "acceptedAnswers": [
+      [
+        "mariz",
+        "budi"
+      ]
+    ],
+    "explanation": "Bimâr is a more formal alternative to mariz. Persian: مریض بودی؟",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s018",
+    "topic": "conversation",
+    "prompt": "What could you do?",
+    "tiles": [
+      "kâr",
+      "bekoni",
+      "che",
+      "mitavânesti"
+    ],
+    "acceptedAnswers": [
+      [
+        "che",
+        "kâr",
+        "mitavânesti",
+        "bekoni"
+      ]
+    ],
+    "explanation": "Past ability mitavânesti takes the subjunctive bekoni. Spoken mitunesti. Persian: چه کار می‌توانستی بکنی؟",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ability",
+    "register": "formal",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s019",
+    "topic": "time",
+    "prompt": "I will not work.",
+    "tiles": [
+      "nakhâham",
+      "kâr",
+      "kard"
+    ],
+    "acceptedAnswers": [
+      [
+        "kâr",
+        "nakhâham",
+        "kard"
+      ]
+    ],
+    "explanation": "Negate the future auxiliary. In conversation use kâr nemikonam with a future time cue. Persian: کار نخواهم کرد.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "future",
+    "register": "formal",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s020",
+    "topic": "time",
+    "prompt": "I will go.",
+    "tiles": [
+      "raft",
+      "khâham"
+    ],
+    "acceptedAnswers": [
+      [
+        "khâham",
+        "raft"
+      ]
+    ],
+    "explanation": "Use the past stem after khâham. Spoken miram can also refer to the future. Persian: خواهم رفت.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "future",
+    "register": "formal",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s021",
+    "topic": "time",
+    "prompt": "I will have time.",
+    "tiles": [
+      "khâham",
+      "vaght",
+      "dâsht"
+    ],
+    "acceptedAnswers": [
+      [
+        "vaght",
+        "khâham",
+        "dâsht"
+      ]
+    ],
+    "explanation": "Khâham dâsht expresses future possession. Persian: وقت خواهم داشت.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "future",
+    "register": "formal",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s022",
+    "topic": "time",
+    "prompt": "I will call.",
+    "tiles": [
+      "khâham",
+      "zang",
+      "zad"
+    ],
+    "acceptedAnswers": [
+      [
+        "zang",
+        "khâham",
+        "zad"
+      ]
+    ],
+    "explanation": "Keep zang before the auxiliary. For a short promise, cheshm or hatman can stand alone. Persian: زنگ خواهم زد.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "future",
+    "register": "formal",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s023",
+    "topic": "time",
+    "prompt": "I’ll call later if possible.",
+    "tiles": [
+      "zang",
+      "agar",
+      "bâshe",
+      "ba’d",
+      "mizanam",
+      "momken"
+    ],
+    "acceptedAnswers": [
+      [
+        "ba’d",
+        "zang",
+        "mizanam",
+        "agar",
+        "momken",
+        "bâshe"
+      ]
+    ],
+    "explanation": "Agar introduces a condition. Bâshe is the spoken subjunctive of budan. Persian: بعد زنگ می‌زنم اگر ممکن باشه.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "conditional",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s024",
+    "topic": "time",
+    "prompt": "I’ll call in an hour.",
+    "tiles": [
+      "sâ’at",
+      "zang",
+      "ye",
+      "dige",
+      "mizanam"
+    ],
+    "acceptedAnswers": [
+      [
+        "ye",
+        "sâ’at",
+        "dige",
+        "zang",
+        "mizanam"
+      ]
+    ],
+    "explanation": "Yek sâ’at digar becomes ye sâ’at dige. The time phrase makes the future meaning clear. Persian: یه ساعت دیگه زنگ می‌زنم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "conditional",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s025",
+    "topic": "feelings",
+    "prompt": "I’ve missed you all!",
+    "tiles": [
+      "barâye",
+      "tang",
+      "delam",
+      "shomâhâ",
+      "shode"
+    ],
+    "acceptedAnswers": [
+      [
+        "delam",
+        "barâye",
+        "shomâhâ",
+        "tang",
+        "shode"
+      ]
+    ],
+    "explanation": "Delam tang shode expresses missing someone. Shomâhâ explicitly addresses a group. Persian: دلم برای شماها تنگ شده!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "idiom",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s026",
+    "topic": "food",
+    "prompt": "I’d like the fish, please.",
+    "tiles": [
+      "ro",
+      "lotfan",
+      "mâhi",
+      "mikhâm"
+    ],
+    "acceptedAnswers": [
+      [
+        "mâhi",
+        "ro",
+        "mikhâm",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Ro marks the specific dish. Mikhâm is short for mikhâham. Persian: ماهی رو می‌خوام لطفاً.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s027",
+    "topic": "food",
+    "prompt": "Could I have one panir sandi, please?",
+    "tiles": [
+      "ye",
+      "sandi",
+      "lotfan",
+      "mishe",
+      "panir",
+      "bedin"
+    ],
+    "acceptedAnswers": [
+      [
+        "mishe",
+        "ye",
+        "panir",
+        "sandi",
+        "bedin",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Mishe … bedin is a polite request. The menu name is as heard. A shorter order is ye panir sandi, lotfan. Persian: می‌شه یه پنیر سندی بدین لطفاً؟",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s028",
+    "topic": "descriptions",
+    "prompt": "It’s cheaper.",
+    "tiles": [
+      "arzuntare"
+    ],
+    "acceptedAnswers": [
+      [
+        "arzuntare"
+      ]
+    ],
+    "explanation": "Arzân becomes arzun. Add -tar for comparison and -e for is. Javântar means younger. Persian: ارزون‌تره.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "comparative",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s029",
+    "topic": "descriptions",
+    "prompt": "How interesting!",
+    "tiles": [
+      "jâleb",
+      "che"
+    ],
+    "acceptedAnswers": [
+      [
+        "che",
+        "jâleb"
+      ]
+    ],
+    "explanation": "Che intensifies an adjective. Jâlebe means it’s interesting. Persian: چه جالب!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "comparative",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s030",
+    "topic": "food",
+    "prompt": "Will you pour me some water?",
+    "tiles": [
+      "âb",
+      "barâm",
+      "mirizi"
+    ],
+    "acceptedAnswers": [
+      [
+        "barâm",
+        "âb",
+        "mirizi"
+      ]
+    ],
+    "explanation": "Barâm contracts barâye man. Persian: برام آب می‌ریزی؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s031",
+    "topic": "food",
+    "prompt": "Yes, I’ll pour you some water.",
+    "tiles": [
+      "barât",
+      "mirizam",
+      "âre",
+      "âb"
+    ],
+    "acceptedAnswers": [
+      [
+        "âre",
+        "barât",
+        "âb",
+        "mirizam"
+      ]
+    ],
+    "explanation": "Barât means for you. Persian: آره برات آب می‌ریزم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s032",
+    "topic": "food",
+    "prompt": "Yesterday I poured coffee for her, but today I’m pouring tea for her.",
+    "tiles": [
+      "barâsh",
+      "rikhtam",
+      "emruz",
+      "chây",
+      "diruz",
+      "ghahve",
+      "ammâ",
+      "barâsh",
+      "mirizam"
+    ],
+    "acceptedAnswers": [
+      [
+        "diruz",
+        "barâsh",
+        "ghahve",
+        "rikhtam",
+        "ammâ",
+        "emruz",
+        "barâsh",
+        "chây",
+        "mirizam"
+      ]
+    ],
+    "explanation": "Barâsh can mean for him or for her. Persian: دیروز براش قهوه ریختم اما امروز براش چای می‌ریزم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s033",
+    "topic": "food",
+    "prompt": "You put too much salt in the food.",
+    "tiles": [
+      "tu",
+      "ziyâd",
+      "mirizi",
+      "to",
+      "ghazâ",
+      "namak"
+    ],
+    "acceptedAnswers": [
+      [
+        "to",
+        "tu",
+        "ghazâ",
+        "ziyâd",
+        "namak",
+        "mirizi"
+      ]
+    ],
+    "explanation": "To is you. Tu means in. Rikhtan also applies to dry ingredients. Persian: تو تو غذا زیاد نمک می‌ریزی.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s034",
+    "topic": "food",
+    "prompt": "I eat with a spoon and fork.",
+    "tiles": [
+      "bâ",
+      "o",
+      "ghazâ",
+      "man",
+      "ghâshogh",
+      "changâl",
+      "mikhoram"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "bâ",
+        "ghâshogh",
+        "o",
+        "changâl",
+        "ghazâ",
+        "mikhoram"
+      ]
+    ],
+    "explanation": "Bâ introduces the utensils. Persian: من با قاشق و چنگال غذا می‌خورم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s035",
+    "topic": "food",
+    "prompt": "Yesterday I put sugar in my tea and stirred it.",
+    "tiles": [
+      "tu",
+      "shekar",
+      "o",
+      "zadam",
+      "diruz",
+      "châyam",
+      "rikhtam",
+      "ham"
+    ],
+    "acceptedAnswers": [
+      [
+        "diruz",
+        "tu",
+        "châyam",
+        "shekar",
+        "rikhtam",
+        "o",
+        "ham",
+        "zadam"
+      ]
+    ],
+    "explanation": "Ham zadan means to stir or whisk. Persian: دیروز تو چایم شکر ریختم و هم زدم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s036",
+    "topic": "food",
+    "prompt": "I’m mixing the cake batter right now.",
+    "tiles": [
+      "dâram",
+      "keyk",
+      "makhlut",
+      "alân",
+      "mâye-ye",
+      "ro",
+      "mikonam"
+    ],
+    "acceptedAnswers": [
+      [
+        "alân",
+        "dâram",
+        "mâye-ye",
+        "keyk",
+        "ro",
+        "makhlut",
+        "mikonam"
+      ]
+    ],
+    "explanation": "Use dâram with the present for an action in progress. Persian: الان دارم مایهٔ کیک رو مخلوط می‌کنم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s037",
+    "topic": "food",
+    "prompt": "How shall we cook an omelette?",
+    "tiles": [
+      "omlet",
+      "chetor",
+      "bepazim"
+    ],
+    "acceptedAnswers": [
+      [
+        "chetor",
+        "omlet",
+        "bepazim"
+      ]
+    ],
+    "explanation": "Bepazim is the first-person plural subjunctive. Persian: چطور املت بپزیم؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s038",
+    "topic": "food",
+    "prompt": "First we chop the tomatoes.",
+    "tiles": [
+      "goje-farangihâ",
+      "khord",
+      "avval",
+      "ro",
+      "mikonim"
+    ],
+    "acceptedAnswers": [
+      [
+        "avval",
+        "goje-farangihâ",
+        "ro",
+        "khord",
+        "mikonim"
+      ]
+    ],
+    "explanation": "Khord kardan means chop. Khord alone can mean ate. Persian: اول گوجه‌فرنگی‌ها رو خرد می‌کنیم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s039",
+    "topic": "food",
+    "prompt": "Our omelette is ready.",
+    "tiles": [
+      "mâ",
+      "omlet-e",
+      "âmâde-st"
+    ],
+    "acceptedAnswers": [
+      [
+        "omlet-e",
+        "mâ",
+        "âmâde-st"
+      ]
+    ],
+    "explanation": "The spoken contraction âmâdas is also common. Persian: املت ما آماده‌ست.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s040",
+    "topic": "food",
+    "prompt": "They eat chicken and rice for lunch.",
+    "tiles": [
+      "nâhâr",
+      "o",
+      "mikhoran",
+      "unâ",
+      "polo",
+      "morgh"
+    ],
+    "acceptedAnswers": [
+      [
+        "unâ",
+        "nâhâr",
+        "polo",
+        "o",
+        "morgh",
+        "mikhoran"
+      ]
+    ],
+    "explanation": "Formal ânhâ mikhorand becomes unâ mikhoran. Persian: اونا ناهار پلو و مرغ می‌خورن.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s041",
+    "topic": "food",
+    "prompt": "Last night he ate dinner.",
+    "tiles": [
+      "dishab",
+      "khord",
+      "un",
+      "shâm"
+    ],
+    "acceptedAnswers": [
+      [
+        "un",
+        "dishab",
+        "shâm",
+        "khord"
+      ]
+    ],
+    "explanation": "The third-person singular simple past has no ending. Persian: اون دیشب شام خورد.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s042",
+    "topic": "food",
+    "prompt": "Do you have a reservation?",
+    "tiles": [
+      "dârin",
+      "rezerv"
+    ],
+    "acceptedAnswers": [
+      [
+        "rezerv",
+        "dârin"
+      ]
+    ],
+    "explanation": "Dârin is the spoken polite or plural form of dârid. Persian: رزرو دارین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s043",
+    "topic": "food",
+    "prompt": "How many people are in your party?",
+    "tiles": [
+      "nafarin",
+      "chand"
+    ],
+    "acceptedAnswers": [
+      [
+        "chand",
+        "nafarin"
+      ]
+    ],
+    "explanation": "Nafar counts people. The ending -in addresses the group. Persian: چند نفرین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s044",
+    "topic": "food",
+    "prompt": "There are five of us.",
+    "tiles": [
+      "nafarim",
+      "panj"
+    ],
+    "acceptedAnswers": [
+      [
+        "panj",
+        "nafarim"
+      ]
+    ],
+    "explanation": "The ending -im means we are. Nafar stays singular after a number. Persian: پنج نفریم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s045",
+    "topic": "food",
+    "prompt": "Please follow me.",
+    "tiles": [
+      "donbâl-e",
+      "tashrif",
+      "lotfan",
+      "man",
+      "biyârin"
+    ],
+    "acceptedAnswers": [
+      [
+        "lotfan",
+        "donbâl-e",
+        "man",
+        "tashrif",
+        "biyârin"
+      ]
+    ],
+    "explanation": "Tashrif âvardan is a respectful way to invite someone to come. Persian: لطفاً دنبال من تشریف بیارین.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s046",
+    "topic": "food",
+    "prompt": "Please have a seat here.",
+    "tiles": [
+      "injâ",
+      "befarmâyin"
+    ],
+    "acceptedAnswers": [
+      [
+        "befarmâyin",
+        "injâ"
+      ]
+    ],
+    "explanation": "Befarmâyin invites someone to proceed. Persian: بفرمایین اینجا.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s047",
+    "topic": "food",
+    "prompt": "Here’s the restaurant menu.",
+    "tiles": [
+      "menu-ye",
+      "inam",
+      "resturân"
+    ],
+    "acceptedAnswers": [
+      [
+        "inam",
+        "menu-ye",
+        "resturân"
+      ]
+    ],
+    "explanation": "Inam contracts in ham. Persian: اینم منوی رستوران.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s048",
+    "topic": "food",
+    "prompt": "May I take your order?",
+    "tiles": [
+      "sefâreshetun-o",
+      "mitunam",
+      "begiram"
+    ],
+    "acceptedAnswers": [
+      [
+        "mitunam",
+        "sefâreshetun-o",
+        "begiram"
+      ]
+    ],
+    "explanation": "The ending -etun means your. The final -o marks the object. Persian: می‌تونم سفارشتون رو بگیرم؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s049",
+    "topic": "food",
+    "prompt": "Could you come back in a few minutes, please?",
+    "tiles": [
+      "lotfan",
+      "daghighe",
+      "biyâin",
+      "momkene",
+      "chand",
+      "dige"
+    ],
+    "acceptedAnswers": [
+      [
+        "momkene",
+        "lotfan",
+        "chand",
+        "daghighe",
+        "dige",
+        "biyâin"
+      ]
+    ],
+    "explanation": "Momkene introduces a polite request with the subjunctive. Persian: ممکنه لطفاً چند دقیقه دیگه بیاین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s050",
+    "topic": "food",
+    "prompt": "Let me know whenever you’re ready.",
+    "tiles": [
+      "moghe",
+      "budin",
+      "man",
+      "bedin",
+      "har",
+      "âmâde",
+      "be",
+      "khabar"
+    ],
+    "acceptedAnswers": [
+      [
+        "har",
+        "moghe",
+        "âmâde",
+        "budin",
+        "be",
+        "man",
+        "khabar",
+        "bedin"
+      ]
+    ],
+    "explanation": "Khabar bedin means let me know. Begin means tell me. Persian: هر موقع آماده بودین به من خبر بدین.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s051",
+    "topic": "food",
+    "prompt": "Could you take our order, please?",
+    "tiles": [
+      "lotfan",
+      "mâ",
+      "begirin",
+      "momkene",
+      "sefâresh-e",
+      "ro"
+    ],
+    "acceptedAnswers": [
+      [
+        "momkene",
+        "lotfan",
+        "sefâresh-e",
+        "mâ",
+        "ro",
+        "begirin"
+      ]
+    ],
+    "explanation": "Ro follows the whole phrase sefâresh-e mâ. Persian: ممکنه لطفاً سفارش ما رو بگیرین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s052",
+    "topic": "food",
+    "prompt": "Three portions of koobideh with rice and two chicken kebabs, please.",
+    "tiles": [
+      "pors",
+      "kubide",
+      "do",
+      "juje",
+      "lotfan",
+      "se",
+      "chelokabâb-e",
+      "o",
+      "pors",
+      "kabâb"
+    ],
+    "acceptedAnswers": [
+      [
+        "se",
+        "pors",
+        "chelokabâb-e",
+        "kubide",
+        "o",
+        "do",
+        "pors",
+        "juje",
+        "kabâb",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Pors counts servings. For boneless add bi-ostokhân. Persian: سه پرس چلوکباب کوبیده و دو پرس جوجه کباب لطفاً.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s053",
+    "topic": "food",
+    "prompt": "Would you like a starter?",
+    "tiles": [
+      "meyl",
+      "pish-ghazâ",
+      "mikonin"
+    ],
+    "acceptedAnswers": [
+      [
+        "pish-ghazâ",
+        "meyl",
+        "mikonin"
+      ]
+    ],
+    "explanation": "Meyl kardan is a polite way to ask about eating. Persian: پیش‌غذا میل می‌کنین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s054",
+    "topic": "food",
+    "prompt": "What about drinks?",
+    "tiles": [
+      "chetor",
+      "nushidani"
+    ],
+    "acceptedAnswers": [
+      [
+        "nushidani",
+        "chetor"
+      ]
+    ],
+    "explanation": "Chetor after a topic asks what about it. Persian: نوشیدنی چطور؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s055",
+    "topic": "food",
+    "prompt": "Two colas, two dooghs and a water, please.",
+    "tiles": [
+      "tâ",
+      "do",
+      "dugh",
+      "ye",
+      "lotfan",
+      "do",
+      "kokâ",
+      "tâ",
+      "o",
+      "âb"
+    ],
+    "acceptedAnswers": [
+      [
+        "do",
+        "tâ",
+        "kokâ",
+        "do",
+        "tâ",
+        "dugh",
+        "o",
+        "ye",
+        "âb",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Tâ is a general counter. Ye is spoken yek. Persian: دو تا کوکا، دو تا دوغ و یه آب لطفاً.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s056",
+    "topic": "food",
+    "prompt": "Could I have the menu, please?",
+    "tiles": [
+      "ro",
+      "mikonin",
+      "menu",
+      "lotf"
+    ],
+    "acceptedAnswers": [
+      [
+        "menu",
+        "ro",
+        "lotf",
+        "mikonin"
+      ]
+    ],
+    "explanation": "Lotf mikonin politely asks someone to pass something. Persian: منو رو لطف می‌کنین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s057",
+    "topic": "food",
+    "prompt": "Enjoy your meal!",
+    "tiles": [
+      "jânetun",
+      "nush-e"
+    ],
+    "acceptedAnswers": [
+      [
+        "nush-e",
+        "jânetun"
+      ]
+    ],
+    "explanation": "The suffix -etun addresses a group or one person politely. Persian: نوش جانتون!",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s058",
+    "topic": "food",
+    "prompt": "Could you bring an extra plate and glass and a portion of plain rice?",
+    "tiles": [
+      "ye",
+      "o",
+      "livân-e",
+      "va",
+      "pors",
+      "khâli",
+      "momkene",
+      "boshghâb",
+      "ye",
+      "ezâfe",
+      "ye",
+      "berenj-e",
+      "biyârin"
+    ],
+    "acceptedAnswers": [
+      [
+        "momkene",
+        "ye",
+        "boshghâb",
+        "o",
+        "ye",
+        "livân-e",
+        "ezâfe",
+        "va",
+        "ye",
+        "pors",
+        "berenj-e",
+        "khâli",
+        "biyârin"
+      ]
+    ],
+    "explanation": "Biyârin is the spoken polite form of biyâvarid. Persian: ممکنه یه بشقاب و یه لیوان اضافه و یه پرس برنج خالی بیارین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s059",
+    "topic": "food",
+    "prompt": "Could you bring our bill, please?",
+    "tiles": [
+      "mâ",
+      "miârin",
+      "surat-hesâb-e",
+      "ro",
+      "lotfan"
+    ],
+    "acceptedAnswers": [
+      [
+        "surat-hesâb-e",
+        "mâ",
+        "ro",
+        "miârin",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Use ezâfe before mâ and ro after it. Persian: صورت‌حساب ما رو میارین لطفاً؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s060",
+    "topic": "food",
+    "prompt": "How was the food?",
+    "tiles": [
+      "chetor",
+      "ghazâ",
+      "bud"
+    ],
+    "acceptedAnswers": [
+      [
+        "ghazâ",
+        "chetor",
+        "bud"
+      ]
+    ],
+    "explanation": "Bud asks about the past. Persian: غذا چطور بود؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s061",
+    "topic": "food",
+    "prompt": "Were you satisfied?",
+    "tiles": [
+      "budin",
+      "râzi"
+    ],
+    "acceptedAnswers": [
+      [
+        "râzi",
+        "budin"
+      ]
+    ],
+    "explanation": "Budin is spoken budid. Persian: راضی بودین؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s062",
+    "topic": "food",
+    "prompt": "Everything was excellent.",
+    "tiles": [
+      "chi",
+      "bud",
+      "hame",
+      "âli"
+    ],
+    "acceptedAnswers": [
+      [
+        "hame",
+        "chi",
+        "âli",
+        "bud"
+      ]
+    ],
+    "explanation": "Hame chi is spoken hame chiz. Persian: همه چی عالی بود.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s063",
+    "topic": "food",
+    "prompt": "Can I pay by credit card?",
+    "tiles": [
+      "bâ",
+      "kârt",
+      "konam",
+      "mitunam",
+      "kredit",
+      "pardâkht"
+    ],
+    "acceptedAnswers": [
+      [
+        "mitunam",
+        "bâ",
+        "kredit",
+        "kârt",
+        "pardâkht",
+        "konam"
+      ]
+    ],
+    "explanation": "Bâ marks the payment method. Persian: می‌تونم با کردیت کارت پرداخت کنم؟",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s064",
+    "topic": "food",
+    "prompt": "I also added a fifteen per cent tip.",
+    "tiles": [
+      "darsad",
+      "an’âm",
+      "kardam",
+      "pânzdah",
+      "ham",
+      "ezâfe"
+    ],
+    "acceptedAnswers": [
+      [
+        "pânzdah",
+        "darsad",
+        "ham",
+        "an’âm",
+        "ezâfe",
+        "kardam"
+      ]
+    ],
+    "explanation": "Ham means also here. Persian: پانزده درصد هم انعام اضافه کردم.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s065",
+    "topic": "food",
+    "prompt": "Here is your receipt.",
+    "tiles": [
+      "ham",
+      "shomâ",
+      "in",
+      "resid-e"
+    ],
+    "acceptedAnswers": [
+      [
+        "in",
+        "ham",
+        "resid-e",
+        "shomâ"
+      ]
+    ],
+    "explanation": "Ezâfe connects the receipt to its owner. Persian: این هم رسید شما.",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s066",
+    "topic": "food",
+    "prompt": "Have a good day!",
+    "tiles": [
+      "khubi",
+      "bâshin",
+      "ruz-e",
+      "dâshte"
+    ],
+    "acceptedAnswers": [
+      [
+        "ruz-e",
+        "khubi",
+        "dâshte",
+        "bâshin"
+      ]
+    ],
+    "explanation": "Dâshte bâshin expresses a polite wish. Persian: روز خوبی داشته باشین!",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s067",
+    "topic": "food",
+    "prompt": "You have a good day too!",
+    "tiles": [
+      "shomâ",
+      "bekheyr",
+      "ruz-e",
+      "ham"
+    ],
+    "acceptedAnswers": [
+      [
+        "ruz-e",
+        "shomâ",
+        "ham",
+        "bekheyr"
+      ]
+    ],
+    "explanation": "Ham returns the wish. Persian: روز شما هم بخیر!",
+    "source": "Foods_Cooking-Final • December 2026",
+    "grammar": "ordering",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s068",
+    "topic": "work",
+    "prompt": "Do you think online work or in-person work is better?",
+    "tiles": [
+      "nazaret",
+      "ânlâyn",
+      "yâ",
+      "hozuri",
+      "be",
+      "kâr-e",
+      "behtare",
+      "kâr-e"
+    ],
+    "acceptedAnswers": [
+      [
+        "be",
+        "nazaret",
+        "kâr-e",
+        "ânlâyn",
+        "behtare",
+        "yâ",
+        "kâr-e",
+        "hozuri"
+      ]
+    ],
+    "explanation": "Be nazaret asks for one person’s opinion. Yâ offers alternatives. Persian: به نظرت کار آنلاین بهتره یا کار حضوری؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s069",
+    "topic": "work",
+    "prompt": "I think in-person work is better.",
+    "tiles": [
+      "nazaram",
+      "hozuri",
+      "be",
+      "kâr-e",
+      "behtare"
+    ],
+    "acceptedAnswers": [
+      [
+        "be",
+        "nazaram",
+        "kâr-e",
+        "hozuri",
+        "behtare"
+      ]
+    ],
+    "explanation": "Be plus nazar plus -am means in my opinion. Persian: به نظرم کار حضوری بهتره.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s070",
+    "topic": "work",
+    "prompt": "You can see your colleagues and friends at the company.",
+    "tiles": [
+      "sherkat",
+      "hamkârât",
+      "dustât",
+      "bebini",
+      "tu",
+      "mituni",
+      "o",
+      "ro"
+    ],
+    "acceptedAnswers": [
+      [
+        "tu",
+        "sherkat",
+        "mituni",
+        "hamkârât",
+        "o",
+        "dustât",
+        "ro",
+        "bebini"
+      ]
+    ],
+    "explanation": "Dust-hâ becomes dustâ, then dustât with the possessive ending. Ro can mark the whole coordinated object. Persian: تو شرکت می‌تونی همکارات و دوستات رو ببینی.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s071",
+    "topic": "work",
+    "prompt": "What about traffic? Do you think it’s worth it?",
+    "tiles": [
+      "chi",
+      "nazaret",
+      "terâfik",
+      "be",
+      "miarze"
+    ],
+    "acceptedAnswers": [
+      [
+        "terâfik",
+        "chi",
+        "be",
+        "nazaret",
+        "miarze"
+      ]
+    ],
+    "explanation": "Miarze asks whether something is worthwhile. Persian: ترافیک چی؟ به نظرت می‌ارزه؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s072",
+    "topic": "work",
+    "prompt": "Traffic isn’t very important to me because I usually take the metro to work.",
+    "tiles": [
+      "kheyli",
+      "mohem",
+      "chon",
+      "bâ",
+      "miram",
+      "kâr",
+      "terâfik",
+      "barâm",
+      "nist",
+      "ma’mulan",
+      "metro",
+      "sar-e"
+    ],
+    "acceptedAnswers": [
+      [
+        "terâfik",
+        "kheyli",
+        "barâm",
+        "mohem",
+        "nist",
+        "chon",
+        "ma’mulan",
+        "bâ",
+        "metro",
+        "miram",
+        "sar-e",
+        "kâr"
+      ]
+    ],
+    "explanation": "Nist may sound like nis. Sar-e kâr means to work here. Persian: ترافیک خیلی برام مهم نیست چون معمولاً با مترو می‌رم سر کار.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s073",
+    "topic": "work",
+    "prompt": "Do you want your colleagues to be clever or hard-working?",
+    "tiles": [
+      "dâri",
+      "bâhush",
+      "yâ",
+      "dust",
+      "hamkârât",
+      "bâshan",
+      "sakhtkush"
+    ],
+    "acceptedAnswers": [
+      [
+        "dust",
+        "dâri",
+        "hamkârât",
+        "bâhush",
+        "bâshan",
+        "yâ",
+        "sakhtkush"
+      ]
+    ],
+    "explanation": "Bâshan is the spoken plural subjunctive of budan. Persian: دوست داری همکارات باهوش باشن یا سخت‌کوش؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s074",
+    "topic": "work",
+    "prompt": "I prefer my colleagues to be clever.",
+    "tiles": [
+      "midam",
+      "bâhush",
+      "tarjih",
+      "hamkârâm",
+      "bâshan"
+    ],
+    "acceptedAnswers": [
+      [
+        "tarjih",
+        "midam",
+        "hamkârâm",
+        "bâhush",
+        "bâshan"
+      ]
+    ],
+    "explanation": "Formal man tarjih mideham ke hamkârânam bâhush bâshand. Spoken Persian often drops ke. Persian: ترجیح می‌دم همکارام باهوش باشن.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s075",
+    "topic": "work",
+    "prompt": "Working with them is more interesting.",
+    "tiles": [
+      "kardan",
+      "jâlebtare",
+      "kâr",
+      "bâhâshun"
+    ],
+    "acceptedAnswers": [
+      [
+        "kâr",
+        "kardan",
+        "bâhâshun",
+        "jâlebtare"
+      ]
+    ],
+    "explanation": "Bâhâshun means bâ unâ, formally bâ ânhâ. Jâleb plus -tar makes the comparative. Persian: کار کردن باهاشون جالب‌تره.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s076",
+    "topic": "conversation",
+    "prompt": "Do you think Costco is a good shop?",
+    "tiles": [
+      "nazaret",
+      "forushgâh-e",
+      "be",
+      "Costco",
+      "khubie"
+    ],
+    "acceptedAnswers": [
+      [
+        "be",
+        "nazaret",
+        "Costco",
+        "forushgâh-e",
+        "khubie"
+      ]
+    ],
+    "explanation": "Khubie combines khub, indefinite -i and spoken -e. Persian: به نظرت کاستکو فروشگاه خوبیه؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s077",
+    "topic": "conversation",
+    "prompt": "Its prices are lower than those of other shops.",
+    "tiles": [
+      "az",
+      "dige",
+      "gheymatâsh",
+      "forushgâhâ-ye",
+      "arzuntare"
+    ],
+    "acceptedAnswers": [
+      [
+        "gheymatâsh",
+        "az",
+        "forushgâhâ-ye",
+        "dige",
+        "arzuntare"
+      ]
+    ],
+    "explanation": "Az introduces the comparison. Gheymatâsh is a spoken form of gheymat-hâyash. Persian: قیمتاش از فروشگاه‌های دیگه ارزون‌تره.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s078",
+    "topic": "conversation",
+    "prompt": "Its employees are friendly too.",
+    "tiles": [
+      "ham",
+      "khosh-barkhordan",
+      "kârmandâsh",
+      "kheyli"
+    ],
+    "acceptedAnswers": [
+      [
+        "kârmandâsh",
+        "ham",
+        "kheyli",
+        "khosh-barkhordan"
+      ]
+    ],
+    "explanation": "Ham may sound like -am after kârmandâsh. The final -an means they are. Persian: کارمنداش هم خیلی خوش‌برخوردن.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s079",
+    "topic": "conversation",
+    "prompt": "I also like its music.",
+    "tiles": [
+      "muzikesh-o",
+      "dâram",
+      "hamintor",
+      "dust"
+    ],
+    "acceptedAnswers": [
+      [
+        "hamintor",
+        "muzikesh-o",
+        "dust",
+        "dâram"
+      ]
+    ],
+    "explanation": "The ending -esh expresses possession and -o marks the specific object. Persian: همین‌طور موزیکش رو دوست دارم.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s080",
+    "topic": "conversation",
+    "prompt": "I play music.",
+    "tiles": [
+      "muzik",
+      "mikonam",
+      "man",
+      "pakhsh"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "muzik",
+        "pakhsh",
+        "mikonam"
+      ]
+    ],
+    "explanation": "Pakhsh kardan means playing a recording. Persian: من موزیک پخش می‌کنم.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s081",
+    "topic": "conversation",
+    "prompt": "I’m a little tired.",
+    "tiles": [
+      "khaste-am",
+      "yekam"
+    ],
+    "acceptedAnswers": [
+      [
+        "yekam",
+        "khaste-am"
+      ]
+    ],
+    "explanation": "Yekam is short for yek kami. Persian: یکم خسته‌ام.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s082",
+    "topic": "conversation",
+    "prompt": "I don’t know what will happen.",
+    "tiles": [
+      "chi",
+      "nemidunam",
+      "mishe"
+    ],
+    "acceptedAnswers": [
+      [
+        "nemidunam",
+        "chi",
+        "mishe"
+      ]
+    ],
+    "explanation": "Formal nemidânam che mishavad. The present can refer to the future. Persian: نمی‌دونم چی می‌شه.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s083",
+    "topic": "conversation",
+    "prompt": "Do you think Persian is a difficult language?",
+    "tiles": [
+      "nazaret",
+      "zabân-e",
+      "be",
+      "Fârsi",
+      "sakhtie"
+    ],
+    "acceptedAnswers": [
+      [
+        "be",
+        "nazaret",
+        "Fârsi",
+        "zabân-e",
+        "sakhtie"
+      ]
+    ],
+    "explanation": "Sakhtie means is a difficult one. Persian: به نظرت فارسی زبان سختیه؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s084",
+    "topic": "conversation",
+    "prompt": "Its grammar is very different from English.",
+    "tiles": [
+      "zabânesh",
+      "bâ",
+      "fargh",
+      "dastur-e",
+      "kheyli",
+      "Engelisi",
+      "dâre"
+    ],
+    "acceptedAnswers": [
+      [
+        "dastur-e",
+        "zabânesh",
+        "kheyli",
+        "bâ",
+        "Engelisi",
+        "fargh",
+        "dâre"
+      ]
+    ],
+    "explanation": "Formal tafâvot dârad corresponds to spoken fargh dâre. Bâ introduces the comparison. Persian: دستور زبانش خیلی با انگلیسی فرق داره.",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s085",
+    "topic": "conversation",
+    "prompt": "Which country would you like to see?",
+    "tiles": [
+      "keshvar-o",
+      "dâri",
+      "kodum",
+      "dust",
+      "bebini"
+    ],
+    "acceptedAnswers": [
+      [
+        "kodum",
+        "keshvar-o",
+        "dust",
+        "dâri",
+        "bebini"
+      ]
+    ],
+    "explanation": "Kodâm becomes kodum. The object marker is often pronounced -o after a consonant. Persian: کدوم کشور رو دوست داری ببینی؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s086",
+    "topic": "conversation",
+    "prompt": "Which season do you like most?",
+    "tiles": [
+      "fasl-o",
+      "dust",
+      "kodum",
+      "bishtar",
+      "dâri"
+    ],
+    "acceptedAnswers": [
+      [
+        "kodum",
+        "fasl-o",
+        "bishtar",
+        "dust",
+        "dâri"
+      ]
+    ],
+    "explanation": "Bishtar expresses preference among several choices. Persian: کدوم فصل رو بیشتر دوست داری؟",
+    "source": "Conversation • December 2026",
+    "grammar": "opinions",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s087",
+    "topic": "food",
+    "prompt": "I put the frying pan on the stove.",
+    "tiles": [
+      "mâhitâbe",
+      "ru-ye",
+      "mizâram",
+      "man",
+      "ro",
+      "ojâgh"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "mâhitâbe",
+        "ro",
+        "ru-ye",
+        "ojâgh",
+        "mizâram"
+      ]
+    ],
+    "explanation": "Migozâram becomes mizâram for placing an object. For pouring oil use mirizam. Persian: من ماهیتابه رو روی اجاق می‌ذارم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s088",
+    "topic": "food",
+    "prompt": "Then I mix all the ingredients together.",
+    "tiles": [
+      "hame-ye",
+      "ro",
+      "ham",
+      "mikonam",
+      "ba’d",
+      "mavâd",
+      "bâ",
+      "makhlut"
+    ],
+    "acceptedAnswers": [
+      [
+        "ba’d",
+        "hame-ye",
+        "mavâd",
+        "ro",
+        "bâ",
+        "ham",
+        "makhlut",
+        "mikonam"
+      ]
+    ],
+    "explanation": "Makhlut kardan combines ingredients. Ham zadan describes stirring or beating. Persian: بعد همهٔ مواد رو با هم مخلوط می‌کنم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "dec26-s089",
+    "topic": "food",
+    "prompt": "I’ll have eggs, please.",
+    "tiles": [
+      "morgh",
+      "lotfan",
+      "tokhm-e",
+      "mikhâm"
+    ],
+    "acceptedAnswers": [
+      [
+        "tokhm-e",
+        "morgh",
+        "mikhâm",
+        "lotfan"
+      ]
+    ],
+    "explanation": "Use mikhâm when ordering. Khâham dâsht refers to future possession. Persian: تخم‌مرغ می‌خوام لطفاً.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s090",
+    "topic": "food",
+    "prompt": "Don’t pour oil into the pan!",
+    "tiles": [
+      "mâhitâbe",
+      "nariz",
+      "tu",
+      "rowghan"
+    ],
+    "acceptedAnswers": [
+      [
+        "tu",
+        "mâhitâbe",
+        "rowghan",
+        "nariz"
+      ]
+    ],
+    "explanation": "Beriz is the positive command. Compare nemirizam, narikhtam, mirikhtam and berizam. Persian: تو ماهیتابه روغن نریز!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s091",
+    "topic": "food",
+    "prompt": "Don’t put the plate here!",
+    "tiles": [
+      "ro",
+      "nazâr",
+      "boshghâb",
+      "injâ"
+    ],
+    "acceptedAnswers": [
+      [
+        "boshghâb",
+        "ro",
+        "injâ",
+        "nazâr"
+      ]
+    ],
+    "explanation": "Formal nagozâr contrasts with begozâr. Compare nemigozâram, nagozâshtam, migozâshtam and begozâram. Persian: بشقاب رو اینجا نذار!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s092",
+    "topic": "food",
+    "prompt": "Don’t add salt!",
+    "tiles": [
+      "ezâfe",
+      "namak",
+      "nakon"
+    ],
+    "acceptedAnswers": [
+      [
+        "namak",
+        "ezâfe",
+        "nakon"
+      ]
+    ],
+    "explanation": "Compare ezâfe kon, ezâfe nemikonam, ezâfe nakardam, ezâfe mikardam and ezâfe konam. Persian: نمک اضافه نکن!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s093",
+    "topic": "food",
+    "prompt": "Don’t stir the soup!",
+    "tiles": [
+      "ro",
+      "nazan",
+      "sup",
+      "ham"
+    ],
+    "acceptedAnswers": [
+      [
+        "sup",
+        "ro",
+        "ham",
+        "nazan"
+      ]
+    ],
+    "explanation": "Compare ham bezan, ham nemizanam, ham nazadam, ham mizadam and ham bezanam. Persian: سوپ رو هم نزن!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s094",
+    "topic": "food",
+    "prompt": "Don’t mix these together!",
+    "tiles": [
+      "ro",
+      "ham",
+      "nakon",
+      "inâ",
+      "bâ",
+      "makhlut"
+    ],
+    "acceptedAnswers": [
+      [
+        "inâ",
+        "ro",
+        "bâ",
+        "ham",
+        "makhlut",
+        "nakon"
+      ]
+    ],
+    "explanation": "Compare makhlut kon, makhlut nemikonam, makhlut nakardam, makhlut mikardam and makhlut konam. Persian: اینا رو با هم مخلوط نکن!",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s095",
+    "topic": "food",
+    "prompt": "I used to put sugar in my tea.",
+    "tiles": [
+      "tu",
+      "shekar",
+      "ghablan",
+      "châyam",
+      "mirikhtam"
+    ],
+    "acceptedAnswers": [
+      [
+        "ghablan",
+        "tu",
+        "châyam",
+        "shekar",
+        "mirikhtam"
+      ]
+    ],
+    "explanation": "Mirikhtam can express a past habit. Dâshtam mirikhtam focuses on an action underway. Persian: قبلاً تو چایم شکر می‌ریختم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "cooking",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s096",
+    "topic": "conversation",
+    "prompt": "It might rain tomorrow.",
+    "tiles": [
+      "fardâ",
+      "biyâd",
+      "momkene",
+      "bârân"
+    ],
+    "acceptedAnswers": [
+      [
+        "momkene",
+        "fardâ",
+        "bârân",
+        "biyâd"
+      ]
+    ],
+    "explanation": "Formal momken ast becomes momkene. Use a subjunctive verb for the possibility. Persian: ممکنه فردا باران بیاد.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "subjunctive",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s097",
+    "topic": "conversation",
+    "prompt": "I can speak Farsi.",
+    "tiles": [
+      "Fârsi",
+      "bezanam",
+      "mitunam",
+      "harf"
+    ],
+    "acceptedAnswers": [
+      [
+        "mitunam",
+        "Fârsi",
+        "harf",
+        "bezanam"
+      ]
+    ],
+    "explanation": "Mitavânam becomes mitunam. Harf bezanam is the subjunctive of harf zadan. Persian: می‌تونم فارسی حرف بزنم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "subjunctive",
+    "register": "spoken",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dec26-s098",
+    "topic": "sentence-building",
+    "prompt": "I read this book yesterday.",
+    "tiles": [
+      "diruz",
+      "ketâb",
+      "khândam",
+      "man",
+      "in",
+      "râ"
+    ],
+    "acceptedAnswers": [
+      [
+        "man",
+        "diruz",
+        "in",
+        "ketâb",
+        "râ",
+        "khândam"
+      ]
+    ],
+    "explanation": "Râ follows the specific direct object. In speech use ro or the suffix -o. Persian: من دیروز این کتاب را خواندم.",
+    "source": "Farsi chats • 6–22 December 2026",
+    "grammar": "direct-object",
+    "register": "formal",
+    "difficulty": "beginner"
   }
 ]

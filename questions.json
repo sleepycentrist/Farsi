@@ -5602,5 +5602,1646 @@
     "imperative": "dar biâr",
     "present": "dar miâvaram / dar miâram",
     "source": "Clothing lesson — 15 November 2026"
+  },
+  {
+    "id": "clothes-1124-v01",
+    "farsi": "suvishert",
+    "persian": "سویشرت",
+    "english": "Sweatshirt",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v02",
+    "farsi": "mânto",
+    "persian": "مانتو",
+    "english": "Long outer tunic / coat",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v03",
+    "farsi": "kafsh-e varzeshi",
+    "persian": "کفش ورزشی",
+    "english": "Trainers",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v04",
+    "farsi": "shâl",
+    "persian": "شال",
+    "english": "Shawl / scarf",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v05",
+    "farsi": "kif",
+    "persian": "کیف",
+    "english": "Bag",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v06",
+    "farsi": "sutin",
+    "persian": "سوتین",
+    "english": "Bra",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v07",
+    "farsi": "lebâs-e khâb",
+    "persian": "لباس خواب",
+    "english": "Nightwear / sleepwear",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v08",
+    "farsi": "lebâs-e shenâ",
+    "persian": "لباس شنا",
+    "english": "Swimwear",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v09",
+    "farsi": "mâyo",
+    "persian": "مایو",
+    "english": "Swimsuit",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v10",
+    "farsi": "lebâs-e varzeshi",
+    "persian": "لباس ورزشی",
+    "english": "Sportswear",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v11",
+    "farsi": "lebâs-e rasmi",
+    "persian": "لباس رسمی",
+    "english": "Formal clothes",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v12",
+    "farsi": "lebâs-e râhati",
+    "persian": "لباس راحتی",
+    "english": "Comfortable clothes / loungewear",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v13",
+    "farsi": "pirâhan-e zanune",
+    "persian": "پیراهن زنونه",
+    "english": "Women’s dress",
+    "category": "clothing",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v14",
+    "farsi": "pârsâl",
+    "persian": "پارسال",
+    "english": "Last year",
+    "category": "time",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v15",
+    "farsi": "emsâl",
+    "persian": "امسال",
+    "english": "This year",
+    "category": "time",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v16",
+    "farsi": "in hafte",
+    "persian": "این هفته",
+    "english": "This week",
+    "category": "time",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v17",
+    "farsi": "in mâh",
+    "persian": "این ماه",
+    "english": "This month",
+    "category": "time",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v18",
+    "farsi": "mehmuni",
+    "persian": "مهمونی",
+    "english": "Party / social gathering",
+    "category": "media",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v19",
+    "farsi": "khoshtip",
+    "persian": "خوش‌تیپ",
+    "english": "Well dressed / handsome",
+    "category": "descriptions",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v20",
+    "farsi": "andâze",
+    "persian": "اندازه",
+    "english": "Size",
+    "category": "descriptions",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v21",
+    "farsi": "tang",
+    "persian": "تنگ",
+    "english": "Tight",
+    "category": "descriptions",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v22",
+    "farsi": "lebâsforushi",
+    "persian": "لباس‌فروشی",
+    "english": "Clothes shop",
+    "category": "money",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v23",
+    "farsi": "goshâd",
+    "persian": "گشاد",
+    "english": "Loose / baggy",
+    "category": "descriptions",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v24",
+    "farsi": "jens",
+    "persian": "جنس",
+    "english": "Fabric / type of material",
+    "category": "descriptions",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v25",
+    "farsi": "otâgh-e porov",
+    "persian": "اتاق پرو",
+    "english": "Fitting room / changing room",
+    "category": "money",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-v26",
+    "farsi": "forushande",
+    "persian": "فروشنده",
+    "english": "Salesperson",
+    "category": "money",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-verb1",
+    "kind": "verb",
+    "category": "verbs",
+    "farsi": "emtehân kardan",
+    "persian": "امتحان کردن",
+    "english": "Try / test; try on (clothing)",
+    "presentStem": "emtehân kon",
+    "pastStem": "emtehân kard",
+    "imperative": "emtehân kon",
+    "present": "emtehân mikonam",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "clothes-1124-verb2",
+    "kind": "verb",
+    "category": "verbs",
+    "farsi": "set kardan",
+    "persian": "ست کردن",
+    "english": "Match / coordinate (clothes)",
+    "presentStem": "set kon",
+    "pastStem": "set kard",
+    "imperative": "set kon",
+    "present": "set mikonam",
+    "source": "List Farsi Clothes Words — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v01",
+    "farsi": "va'de-ye ghazâyi",
+    "persian": "وعدهٔ غذایی",
+    "english": "Meal",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026",
+    "plural": {
+      "farsi": "va'de-hâ-ye ghazâyi",
+      "persian": "وعده‌های غذایی"
+    }
+  },
+  {
+    "id": "food-1124-v02",
+    "farsi": "asrâne / asrune",
+    "persian": "عصرانه / عصرونه",
+    "english": "Afternoon or early-evening snack",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v03",
+    "farsi": "nimru",
+    "persian": "نیمرو",
+    "english": "Fried egg / fried eggs",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v04",
+    "farsi": "asal",
+    "persian": "عسل",
+    "english": "Honey",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v05",
+    "farsi": "sonnati",
+    "persian": "سنتی",
+    "english": "Traditional (e.g. traditional bread)",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v06",
+    "farsi": "lavâsh",
+    "persian": "لواش",
+    "english": "Lavash, a thin flatbread",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v07",
+    "farsi": "sangak",
+    "persian": "سنگک",
+    "english": "Sangak, a flatbread baked on small stones",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v08",
+    "farsi": "barbari",
+    "persian": "بربری",
+    "english": "Barbari, a thick, ridged flatbread",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v09",
+    "farsi": "taftun",
+    "persian": "تافتون",
+    "english": "Taftoon, a soft, round flatbread",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v10",
+    "farsi": "gusht",
+    "persian": "گوشت",
+    "english": "Meat",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v11",
+    "farsi": "ghazâ",
+    "persian": "غذا",
+    "english": "Food / meal",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v12",
+    "farsi": "nân / nun",
+    "persian": "نان / نون",
+    "english": "Bread",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v13",
+    "farsi": "âb",
+    "persian": "آب",
+    "english": "Water",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v14",
+    "farsi": "panir",
+    "persian": "پنیر",
+    "english": "Cheese",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v15",
+    "farsi": "mâst",
+    "persian": "ماست",
+    "english": "Yoghurt",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v16",
+    "farsi": "khâme",
+    "persian": "خامه",
+    "english": "Cream",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v17",
+    "farsi": "morgh",
+    "persian": "مرغ",
+    "english": "Chicken (bird or meat)",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v18",
+    "farsi": "gusht-e charkh-karde",
+    "persian": "گوشت چرخ‌کرده",
+    "english": "Minced meat",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v19",
+    "farsi": "sup",
+    "persian": "سوپ",
+    "english": "Soup",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v20",
+    "farsi": "khoresh",
+    "persian": "خورش",
+    "english": "Stew served with rice",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v21",
+    "farsi": "sabzijât",
+    "persian": "سبزیجات",
+    "english": "Vegetables",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v22",
+    "farsi": "namak",
+    "persian": "نمک",
+    "english": "Salt",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v23",
+    "farsi": "felfel",
+    "persian": "فلفل",
+    "english": "Pepper",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v24",
+    "farsi": "rowghan",
+    "persian": "روغن",
+    "english": "Oil / cooking oil",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v25",
+    "farsi": "sib",
+    "persian": "سیب",
+    "english": "Apple",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v26",
+    "farsi": "moz",
+    "persian": "موز",
+    "english": "Banana",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v27",
+    "farsi": "porteghâl",
+    "persian": "پرتقال",
+    "english": "Orange",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v28",
+    "farsi": "khiâr",
+    "persian": "خیار",
+    "english": "Cucumber",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v29",
+    "farsi": "goje-farangi",
+    "persian": "گوجه‌فرنگی",
+    "english": "Tomato",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v30",
+    "farsi": "piyâz",
+    "persian": "پیاز",
+    "english": "Onion",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v31",
+    "farsi": "sir",
+    "persian": "سیر",
+    "english": "Garlic",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v32",
+    "farsi": "havij",
+    "persian": "هویج",
+    "english": "Carrot",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v33",
+    "farsi": "adas",
+    "persian": "عدس",
+    "english": "Lentils",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v34",
+    "farsi": "lubiâ",
+    "persian": "لوبیا",
+    "english": "Beans",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v35",
+    "farsi": "ârd",
+    "persian": "آرد",
+    "english": "Flour",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "food-1124-v36",
+    "farsi": "miyânva'de",
+    "persian": "میان‌وعده",
+    "english": "Snack between meals",
+    "category": "food",
+    "source": "Food vocabulary — 24 November 2026"
+  },
+  {
+    "id": "dec26-v001",
+    "farsi": "âshpazi",
+    "persian": "آشپزی",
+    "english": "Cooking",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v002",
+    "farsi": "ghorme sabzi",
+    "persian": "قورمه‌سبزی",
+    "english": "Persian herb stew",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v003",
+    "farsi": "gheyme",
+    "persian": "قیمه",
+    "english": "Split pea and meat stew",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v004",
+    "farsi": "torshi",
+    "persian": "ترشی",
+    "english": "Pickled vegetables",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v005",
+    "farsi": "kabâb",
+    "persian": "کباب",
+    "english": "Kebab",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v006",
+    "farsi": "tahdig",
+    "persian": "ته‌دیگ",
+    "english": "Crisp crust at the bottom of the pot",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v007",
+    "farsi": "kufte",
+    "persian": "کوفته",
+    "english": "Meatball",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v008",
+    "farsi": "omlet",
+    "persian": "املت",
+    "english": "Omelette",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v009",
+    "farsi": "adasi",
+    "persian": "عدسی",
+    "english": "Lentil soup or stew",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v010",
+    "farsi": "dolme",
+    "persian": "دلمه",
+    "english": "Stuffed leaves or vegetables",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v011",
+    "farsi": "sabzi khordan",
+    "persian": "سبزی خوردن",
+    "english": "Fresh herbs served with a meal",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v012",
+    "farsi": "gerdu",
+    "persian": "گردو",
+    "english": "Walnut",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v013",
+    "farsi": "panir o gerdu",
+    "persian": "پنیر و گردو",
+    "english": "Cheese and walnuts",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v014",
+    "farsi": "mâst-o-khiâr",
+    "persian": "ماست و خیار",
+    "english": "Yoghurt and cucumber dip",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v015",
+    "farsi": "kashk-o-bâdemjân",
+    "persian": "کشک و بادمجان",
+    "english": "Aubergine dip with kashk",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v016",
+    "farsi": "hommos",
+    "persian": "حمص",
+    "english": "Hummus",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v017",
+    "farsi": "tahchin",
+    "persian": "ته‌چین",
+    "english": "Layered saffron rice cake",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v018",
+    "farsi": "pitzâ",
+    "persian": "پیتزا",
+    "english": "Pizza",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v019",
+    "farsi": "shirini",
+    "persian": "شیرینی",
+    "english": "Pastry or sweet",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v020",
+    "farsi": "zardchube",
+    "persian": "زردچوبه",
+    "english": "Turmeric",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v021",
+    "farsi": "vânil",
+    "persian": "وانیل",
+    "english": "Vanilla",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v022",
+    "farsi": "rob-e goje-farangi",
+    "persian": "رب گوجه‌فرنگی",
+    "english": "Tomato paste",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v023",
+    "farsi": "advie",
+    "persian": "ادویه",
+    "english": "Spices or seasoning",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v024",
+    "farsi": "mâye-ye keyk",
+    "persian": "مایهٔ کیک",
+    "english": "Cake batter",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v025",
+    "farsi": "keyk",
+    "persian": "کیک",
+    "english": "Cake",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v026",
+    "farsi": "sos",
+    "persian": "سس",
+    "english": "Sauce",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v027",
+    "farsi": "dastur-e pokht",
+    "persian": "دستور پخت",
+    "english": "Recipe",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v028",
+    "farsi": "harârat-e molâyem",
+    "persian": "حرارت ملایم",
+    "english": "Gentle to moderate heat",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v029",
+    "farsi": "rezerv",
+    "persian": "رزرو",
+    "english": "Reservation",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v030",
+    "farsi": "menu",
+    "persian": "منو",
+    "english": "Menu",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v031",
+    "farsi": "sefâresh",
+    "persian": "سفارش",
+    "english": "Order (food)",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v032",
+    "farsi": "pors",
+    "persian": "پرس",
+    "english": "Portion or serving",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v033",
+    "farsi": "chelokabâb-e kubide",
+    "persian": "چلوکباب کوبیده",
+    "english": "Minced meat kebab with rice",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v034",
+    "farsi": "juje kabâb",
+    "persian": "جوجه کباب",
+    "english": "Chicken kebab",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v035",
+    "farsi": "mirzâ ghâsemi",
+    "persian": "میرزا قاسمی",
+    "english": "Smoked aubergine, tomato and egg dish",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v036",
+    "farsi": "nushidani",
+    "persian": "نوشیدنی",
+    "english": "Drink or beverage",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v037",
+    "farsi": "kokâ",
+    "persian": "کوکا",
+    "english": "Cola",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v038",
+    "farsi": "dugh",
+    "persian": "دوغ",
+    "english": "Yoghurt drink",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v039",
+    "farsi": "berenj-e khâli",
+    "persian": "برنج خالی",
+    "english": "Plain rice",
+    "category": "food",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v040",
+    "farsi": "ghâshogh",
+    "persian": "قاشق",
+    "english": "Spoon",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v041",
+    "farsi": "changâl",
+    "persian": "چنگال",
+    "english": "Fork",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v042",
+    "farsi": "châghu",
+    "persian": "چاقو",
+    "english": "Knife",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v043",
+    "farsi": "boshghâb",
+    "persian": "بشقاب",
+    "english": "Plate",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v044",
+    "farsi": "livân",
+    "persian": "لیوان",
+    "english": "Drinking glass",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v045",
+    "farsi": "fenjân",
+    "persian": "فنجان",
+    "english": "Cup",
+    "category": "home",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v046",
+    "farsi": "gârson",
+    "persian": "گارسون",
+    "english": "Waiter",
+    "category": "work",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v047",
+    "farsi": "surat-hesâb",
+    "persian": "صورت‌حساب",
+    "english": "Bill or itemised account",
+    "category": "money",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v048",
+    "farsi": "kredit kârt / kârt-e e’tebâri",
+    "persian": "کردیت کارت / کارت اعتباری",
+    "english": "Credit card",
+    "category": "money",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v049",
+    "farsi": "an’âm",
+    "persian": "انعام",
+    "english": "Tip or gratuity",
+    "category": "money",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v050",
+    "farsi": "resid",
+    "persian": "رسید",
+    "english": "Receipt",
+    "category": "money",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v051",
+    "farsi": "ezâfe",
+    "persian": "اضافه",
+    "english": "Extra",
+    "category": "descriptions",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v052",
+    "farsi": "âmâde",
+    "persian": "آماده",
+    "english": "Ready",
+    "category": "descriptions",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v053",
+    "farsi": "behtar",
+    "persian": "بهتر",
+    "english": "Better",
+    "category": "descriptions",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v054",
+    "farsi": "râzi",
+    "persian": "راضی",
+    "english": "Satisfied",
+    "category": "feelings",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v055",
+    "farsi": "avval",
+    "persian": "اول",
+    "english": "First",
+    "category": "time",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v056",
+    "farsi": "har moghe",
+    "persian": "هر موقع",
+    "english": "Whenever",
+    "category": "time",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v057",
+    "farsi": "chand daghighe dige",
+    "persian": "چند دقیقه دیگه",
+    "english": "In a few minutes",
+    "category": "time",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v058",
+    "farsi": "daghighe",
+    "persian": "دقیقه",
+    "english": "Minute",
+    "category": "time",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v059",
+    "farsi": "che khabar?",
+    "persian": "چه خبر؟",
+    "english": "What’s new?",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v060",
+    "farsi": "khabari nist",
+    "persian": "خبری نیست",
+    "english": "No news",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v061",
+    "farsi": "khabar-e khâsi nist",
+    "persian": "خبر خاصی نیست",
+    "english": "Nothing special",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v062",
+    "farsi": "hichi",
+    "persian": "هیچی",
+    "english": "Nothing",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v063",
+    "farsi": "salâmati",
+    "persian": "سلامتی",
+    "english": "All good (in reply to “What’s new?”)",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v064",
+    "farsi": "saram sholughe",
+    "persian": "سرم شلوغه",
+    "english": "I’m busy",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v065",
+    "farsi": "mesl-e hamishe / mes-e hamishe",
+    "persian": "مثل همیشه / مث همیشه",
+    "english": "As always",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v066",
+    "farsi": "che ajab!",
+    "persian": "چه عجب!",
+    "english": "What a surprise to see you!",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v067",
+    "farsi": "kam-peydâyi",
+    "persian": "کم‌پیدایی",
+    "english": "Haven’t seen you in ages",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v068",
+    "farsi": "khosh âmadid / khosh umadin",
+    "persian": "خوش آمدید / خوش اومدین",
+    "english": "Welcome",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v069",
+    "farsi": "moshkeli nist",
+    "persian": "مشکلی نیست",
+    "english": "No problem",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v070",
+    "farsi": "befarmâyid / befarmâyin",
+    "persian": "بفرمایید / بفرمایین",
+    "english": "Please go ahead / here you are",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v071",
+    "farsi": "in ham / inam",
+    "persian": "این هم / اینم",
+    "english": "Here is … (presenting something)",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v072",
+    "farsi": "khedmat-e shomâ",
+    "persian": "خدمت شما",
+    "english": "Here you are (respectful)",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v073",
+    "farsi": "dast-e shomâ dard nakone",
+    "persian": "دست شما درد نکنه",
+    "english": "Thank you for your effort",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v074",
+    "farsi": "bebakhshid",
+    "persian": "ببخشید",
+    "english": "Excuse me / sorry",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v075",
+    "farsi": "moteshakkeram",
+    "persian": "متشکرم",
+    "english": "Thank you",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v076",
+    "farsi": "mamnun",
+    "persian": "ممنون",
+    "english": "Thanks",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v077",
+    "farsi": "donbâl-e",
+    "persian": "دنبالِ",
+    "english": "Following / after",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v078",
+    "farsi": "shomâre",
+    "persian": "شماره",
+    "english": "Number (identifier)",
+    "category": "conversation",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v079",
+    "farsi": "barâm / barât / barâsh",
+    "persian": "برام / برات / براش",
+    "english": "For me / for you / for him or her",
+    "category": "endings",
+    "source": "Foods_Cooking-Final • December 2026"
+  },
+  {
+    "id": "dec26-v080",
+    "farsi": "kâr",
+    "persian": "کار",
+    "english": "Work",
+    "category": "work",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v081",
+    "farsi": "kâr-e ânlâyn",
+    "persian": "کار آنلاین",
+    "english": "Online work",
+    "category": "work",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v082",
+    "farsi": "kâr-e hozuri",
+    "persian": "کار حضوری",
+    "english": "In-person work",
+    "category": "work",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v083",
+    "farsi": "hamkâr",
+    "persian": "همکار",
+    "english": "Colleague",
+    "category": "work",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v084",
+    "farsi": "kârmand",
+    "persian": "کارمند",
+    "english": "Employee",
+    "category": "work",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v085",
+    "farsi": "sakhtkush",
+    "persian": "سخت‌کوش",
+    "english": "Hard-working",
+    "category": "feelings",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v086",
+    "farsi": "khosh-barkhord",
+    "persian": "خوش‌برخورد",
+    "english": "Friendly and courteous",
+    "category": "feelings",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v087",
+    "farsi": "zabân",
+    "persian": "زبان",
+    "english": "Language",
+    "category": "education",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v088",
+    "farsi": "dastur-e zabân / gerâmer",
+    "persian": "دستور زبان / گرامر",
+    "english": "Grammar",
+    "category": "education",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v089",
+    "farsi": "Fârsi",
+    "persian": "فارسی",
+    "english": "Persian (language)",
+    "category": "education",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v090",
+    "farsi": "Engelisi",
+    "persian": "انگلیسی",
+    "english": "English (language)",
+    "category": "education",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v091",
+    "farsi": "zabân",
+    "persian": "زبان",
+    "english": "Tongue (body part)",
+    "category": "health",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v092",
+    "farsi": "keshvar",
+    "persian": "کشور",
+    "english": "Country",
+    "category": "directions",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v093",
+    "farsi": "fasl",
+    "persian": "فصل",
+    "english": "Season",
+    "category": "time",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v094",
+    "farsi": "metro",
+    "persian": "مترو",
+    "english": "Underground train",
+    "category": "travel",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v095",
+    "farsi": "gheymat",
+    "persian": "قیمت",
+    "english": "Price",
+    "category": "money",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v096",
+    "farsi": "muzik",
+    "persian": "موزیک",
+    "english": "Music",
+    "category": "media",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v097",
+    "farsi": "nazar",
+    "persian": "نظر",
+    "english": "Opinion",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v098",
+    "farsi": "be nazaram",
+    "persian": "به نظرم",
+    "english": "In my opinion",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v099",
+    "farsi": "tarjih",
+    "persian": "ترجیح",
+    "english": "Preference",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v100",
+    "farsi": "mohem",
+    "persian": "مهم",
+    "english": "Important",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v101",
+    "farsi": "hamintor",
+    "persian": "همین‌طور",
+    "english": "Likewise / also",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v102",
+    "farsi": "chi shode?",
+    "persian": "چی شده؟",
+    "english": "What’s happened?",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v103",
+    "farsi": "chizi nashode",
+    "persian": "چیزی نشده",
+    "english": "Nothing has happened",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v104",
+    "farsi": "yekam",
+    "persian": "یکم",
+    "english": "A little (spoken)",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v105",
+    "farsi": "miarze?",
+    "persian": "می‌ارزه؟",
+    "english": "Is it worth it?",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v106",
+    "farsi": "fargh / tafâvot",
+    "persian": "فرق / تفاوت",
+    "english": "Difference",
+    "category": "conversation",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v107",
+    "farsi": "bâhâm / bâhât / bâhâsh",
+    "persian": "باهام / باهات / باهاش",
+    "english": "With me / you / him or her",
+    "category": "endings",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v108",
+    "farsi": "bâhâmun / bâhâtun / bâhâshun",
+    "persian": "باهامون / باهاتون / باهاشون",
+    "english": "With us / you (plural) / them",
+    "category": "endings",
+    "source": "Conversation • December 2026"
+  },
+  {
+    "id": "dec26-v109",
+    "farsi": "arzân / arzun",
+    "persian": "ارزان / ارزون",
+    "english": "Cheap or inexpensive",
+    "category": "money",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v110",
+    "farsi": "javân",
+    "persian": "جوان",
+    "english": "A young person",
+    "category": "family",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v111",
+    "farsi": "javâni",
+    "persian": "جوانی",
+    "english": "Youth (period of life)",
+    "category": "family",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v112",
+    "farsi": "Javâd",
+    "persian": "جواد",
+    "english": "Male name meaning generous",
+    "category": "family",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v113",
+    "farsi": "tokhm",
+    "persian": "تخم",
+    "english": "Egg or seed, depending on context",
+    "category": "food",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v114",
+    "farsi": "cheshm",
+    "persian": "چشم",
+    "english": "Certainly / will do (polite reply)",
+    "category": "conversation",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v115",
+    "farsi": "bâshe",
+    "persian": "باشه",
+    "english": "Okay / agreed",
+    "category": "conversation",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v116",
+    "farsi": "momken ast / momkene",
+    "persian": "ممکن است / ممکنه",
+    "english": "It is possible / could …?",
+    "category": "conversation",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v117",
+    "farsi": "mishe …?",
+    "persian": "می‌شه …؟",
+    "english": "Could …? / Is it possible …?",
+    "category": "conversation",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v118",
+    "farsi": "balad",
+    "persian": "بلد",
+    "english": "Knowing how to do something",
+    "category": "conversation",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v119",
+    "farsi": "agar momken bâshe",
+    "persian": "اگر ممکن باشه",
+    "english": "If possible (spoken)",
+    "category": "sentence-building",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v120",
+    "farsi": "ba’d az un",
+    "persian": "بعد از اون",
+    "english": "After that",
+    "category": "sentence-building",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v121",
+    "farsi": "dânestan",
+    "persian": "دانستن",
+    "english": "Know a fact",
+    "category": "verbs",
+    "source": "Farsi chats • 6–22 December 2026",
+    "kind": "verb",
+    "presentStem": "dân",
+    "pastStem": "dânest",
+    "imperative": "bedân",
+    "present": "midânam / midunam"
+  },
+  {
+    "id": "dec26-v122",
+    "farsi": "khâstan",
+    "persian": "خواستن",
+    "english": "Want",
+    "category": "verbs",
+    "source": "Farsi chats • 6–22 December 2026",
+    "kind": "verb",
+    "presentStem": "khâh",
+    "pastStem": "khâst",
+    "imperative": "bekhâh",
+    "present": "mikhâham / mikhâm"
+  },
+  {
+    "id": "dec26-v123",
+    "farsi": "fargh dâshtan",
+    "persian": "فرق داشتن",
+    "english": "Differ",
+    "category": "verbs",
+    "source": "Conversation • December 2026",
+    "kind": "verb",
+    "presentStem": "fargh dâr",
+    "pastStem": "fargh dâsht",
+    "imperative": "fargh dâshte bâsh",
+    "present": "fargh dâram"
+  },
+  {
+    "id": "dec26-v124",
+    "farsi": "mavâd",
+    "persian": "مواد",
+    "english": "Ingredients / materials",
+    "category": "food",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v125",
+    "farsi": "bi-ostokhân",
+    "persian": "بی‌استخوان",
+    "english": "Boneless",
+    "category": "food",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v126",
+    "farsi": "ojâgh",
+    "persian": "اجاق",
+    "english": "Stove",
+    "category": "home",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v127",
+    "farsi": "vaght",
+    "persian": "وقت",
+    "english": "Time (available time)",
+    "category": "time",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v128",
+    "farsi": "bâr",
+    "persian": "بار",
+    "english": "Time or occasion when counting repetitions",
+    "category": "time",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v129",
+    "farsi": "bâyad",
+    "persian": "باید",
+    "english": "Must / should",
+    "category": "sentence-building",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v130",
+    "farsi": "bârân",
+    "persian": "باران",
+    "english": "Rain",
+    "category": "weather",
+    "source": "Farsi chats • 6–22 December 2026"
+  },
+  {
+    "id": "dec26-v131",
+    "farsi": "harf zadan",
+    "persian": "حرف زدن",
+    "english": "Speak or talk (everyday)",
+    "category": "verbs",
+    "source": "Farsi chats • 6–22 December 2026",
+    "kind": "verb",
+    "presentStem": "harf zan",
+    "pastStem": "harf zad",
+    "imperative": "harf bezan",
+    "present": "harf mizanam"
+  },
+  {
+    "id": "dec26-v132",
+    "farsi": "meyl kardan",
+    "persian": "میل کردن",
+    "english": "Eat or drink (polite)",
+    "category": "verbs",
+    "source": "Foods_Cooking-Final • December 2026",
+    "kind": "verb",
+    "presentStem": "meyl kon",
+    "pastStem": "meyl kard",
+    "imperative": "meyl kon",
+    "present": "meyl mikonam"
+  },
+  {
+    "id": "dec26-v133",
+    "farsi": "tashrif âvardan",
+    "persian": "تشریف آوردن",
+    "english": "Come (honorific)",
+    "category": "verbs",
+    "source": "Foods_Cooking-Final • December 2026",
+    "kind": "verb",
+    "presentStem": "tashrif âvar",
+    "pastStem": "tashrif âvard",
+    "imperative": "tashrif biyâvar",
+    "present": "tashrif miâvaram / tashrif miâram"
+  },
+  {
+    "id": "dec26-v134",
+    "farsi": "lotf kardan",
+    "persian": "لطف کردن",
+    "english": "Do a favour",
+    "category": "verbs",
+    "source": "Foods_Cooking-Final • December 2026",
+    "kind": "verb",
+    "presentStem": "lotf kon",
+    "pastStem": "lotf kard",
+    "imperative": "lotf kon",
+    "present": "lotf mikonam"
+  },
+  {
+    "id": "dec26-v135",
+    "farsi": "âfarin",
+    "persian": "آفرین",
+    "english": "Well done!",
+    "category": "conversation",
+    "source": "HW_Correction_20261219 • handwritten corrections"
   }
 ]
